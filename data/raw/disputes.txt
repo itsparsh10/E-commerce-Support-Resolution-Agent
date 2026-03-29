@@ -1,0 +1,258 @@
+DOCUMENT TITLE: Item Disputes Policy — Damaged, Wrong & Missing Items
+DOCUMENT ID: POL-005
+VERSION: 3.3
+EFFECTIVE DATE: January 1, 2024
+LAST UPDATED: February 28, 2024
+ISSUING DEPARTMENT: Customer Experience & Logistics Quality
+APPLIES TO: All ShopNest orders — first-party and marketplace (with distinctions noted)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 1: OVERVIEW AND REPORTING REQUIREMENTS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1.1 Purpose
+This policy establishes the process for resolving disputes where a customer receives an item that is:
+  (a) Damaged in transit or at delivery
+  (b) Different from what was ordered (wrong item, wrong variant, wrong quantity)
+  (c) Missing from a multi-item order
+  (d) Counterfeit or not authentic (authenticity disputes are additionally governed by POL-012)
+
+1.2 Reporting Deadlines — CRITICAL
+Dispute reporting deadlines differ by issue type and item category. Missing these deadlines significantly reduces the customer's ability to receive a remedy:
+
+  - Standard items (apparel, electronics, home goods):
+    Report within 48 hours of delivery for missing/wrong items
+    Report within 7 days of delivery for damaged items
+
+  - Perishable items (food, dairy, fresh produce):
+    Report within 24 hours of delivery for ALL issues (damage, wrong item, quality)
+    No exceptions to the 24-hour window for perishables — ShopNest cannot verify quality claims after 24 hours
+
+  - High-value items (above ₹10,000 / $300):
+    Report within 48 hours for all issues
+    Enhanced verification required (see Section 1.3)
+
+  - Items with factory seals (electronics, supplements, beauty products):
+    Seal must be intact at time of report (or customer must document the broken seal on delivery video)
+
+1.3 Reporting Method
+All disputes must be filed through:
+  (a) ShopNest Dispute Portal at disputes.shopnest.com, OR
+  (b) ShopNest mobile app → "My Orders" → "Report a Problem"
+
+Disputes reported ONLY via phone or chat without a formal portal submission will be registered in the system by the agent, but the customer must still complete the portal submission with evidence within 24 hours.
+
+1.4 Evidence Requirements
+The following evidence is required for ALL dispute types:
+  - At least 2 photographs of the item as received (from different angles)
+  - At least 1 photograph of the packaging (outer box/envelope) showing the ShopNest label and any visible damage
+  - A clear description of the issue
+
+Additional evidence required for specific dispute types is described in the relevant section below.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 2: DAMAGED ITEM DISPUTES
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+2.1 Types of Damage Covered
+ShopNest's dispute process covers the following types of damage:
+  - Physical damage caused during transit (dents, cracks, breaks, liquid damage from packaging failure)
+  - Damage that was pre-existing at time of packing and not visible from product listing photos
+  - Packaging damage severe enough to compromise the integrity of the product
+
+2.2 Types of Damage NOT Covered
+The following are NOT covered under the damaged item dispute process:
+  - Damage caused by customer misuse, improper installation, or negligent handling after delivery
+  - Normal wear and tear from use
+  - Cosmetic damage within manufacturer's acceptable tolerance (minor scratches on non-display surfaces)
+  - Damage discovered more than 7 days after delivery (standard items)
+  - Damage to perishables discovered more than 24 hours after delivery
+
+2.3 First-Party Damaged Item Resolution Process
+Step 1: Customer files dispute via portal with photos (within 7-day window for standard items)
+Step 2: ShopNest Dispute Team reviews evidence within 1 business day
+Step 3: If evidence is sufficient and damage is confirmed:
+  - Option A: Full replacement dispatched (if item is in stock) within 3 business days
+  - Option B: Full refund to original payment method within 5 business days
+  - Customer chooses Option A or B; ShopNest does not override this choice
+  - Customer does NOT need to return the damaged item for claims under ₹2,000 / $50
+  - For claims above ₹2,000 / $50: a return of the damaged item may be required; ShopNest will provide a free return label
+
+2.4 Marketplace Seller Damaged Item
+For marketplace seller orders, the seller is primarily responsible for damage resolution. Process:
+  - Customer files dispute via ShopNest portal (ShopNest acts as intermediary)
+  - Seller has 72 hours to respond with a resolution offer
+  - If seller fails to respond or offers an unsatisfactory resolution, ShopNest Marketplace Support will intervene
+  - ShopNest guarantees a resolution (replacement or refund) within 10 business days even if the seller is unresponsive, funded from the seller's escrow held by ShopNest
+
+2.5 Partial Damage (Item Partially Usable)
+If an item is partially damaged but still partially functional:
+  - Customer may request a partial refund of 25–75% of the item price based on extent of damage
+  - Partial refund requires ShopNest Dispute Team assessment
+  - If the customer prefers a full refund/replacement, they must return the item in its received condition
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 3: WRONG ITEM RECEIVED
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+3.1 Definition
+A "wrong item" dispute applies when the customer receives:
+  - A completely different product than ordered
+  - The correct product in the wrong variant (wrong size, wrong color, wrong model)
+  - The correct product but with incorrect quantities (fewer units than ordered)
+
+3.2 Additional Evidence Required for Wrong Item Claims
+In addition to standard photo evidence (Section 1.4), wrong item claims require:
+  - Photo of the item label, barcode, or product identifier on the received item
+  - Photo of the ShopNest packing slip (usually inside the box) showing what was supposed to be in the order
+
+3.3 Resolution
+If the wrong item claim is verified:
+  - ShopNest arranges pickup of the wrong item at no cost to the customer (free return)
+  - The correct item is dispatched within 2 business days (if in stock), OR
+  - A full refund is issued within 5 business days (if correct item is out of stock, or at customer's preference)
+  - The customer does NOT need to return the wrong item if its value is below ₹500 / $15 (ShopNest will write it off and issue a full refund)
+
+3.4 "Item Not as Described" Disputes
+An item that is technically correct per the order but materially different from the product listing description or photos (wrong material, wrong finish, different features than described) is treated as a "not as described" dispute:
+  - Must be filed within 7 days of delivery
+  - Customer may return the item for a full refund (standard return process applies)
+  - If the listing inaccuracy is confirmed, ShopNest will also flag the product listing for review and may remove it pending correction
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 4: MISSING ITEMS FROM ORDER
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+4.1 Reporting Missing Items
+If a customer receives a package with fewer items than ordered (an item is missing from the shipment):
+  - Must be reported within 48 hours of delivery
+  - Mandatory evidence: photo of the received package contents, photo of the packing slip
+
+4.2 Investigation Process
+ShopNest will investigate missing item claims by:
+  (a) Reviewing the packing list for the order (internal fulfillment record)
+  (b) Reviewing weight records of the packed shipment (if available)
+  (c) Reviewing CCTV footage from the fulfillment center (for high-value items)
+
+Investigation takes 3–5 business days.
+
+4.3 Resolution for Confirmed Missing Items
+If the investigation confirms the item was not packed:
+  - Missing item is dispatched within 3 business days, OR
+  - Refund for the missing item's price is issued within 5 business days
+
+If the investigation is inconclusive (weight records suggest full shipment, but customer claims otherwise):
+  - For orders under ₹1,000 / $30: ShopNest will issue the replacement/refund as goodwill, once per account in any 12-month period
+  - For orders above ₹1,000 / $30: ShopNest may require the customer to provide additional evidence or file a police report before issuing a replacement
+
+4.4 Repeated Missing Item Claims
+Customers who file missing item claims on more than 3 orders in any 6-month period will be flagged for enhanced verification. All subsequent claims will require a written affidavit and may be escalated to the Trust & Safety team.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 5: KEEP ITEM POLICY
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+5.1 When Customers May Keep the Disputed Item
+ShopNest may allow the customer to keep the disputed item (no return required) AND receive a refund or replacement in the following circumstances:
+  - Item value is below ₹500 / $15
+  - Item is perishable and has been reported within 24 hours (returning spoiled food is impractical)
+  - Item is damaged beyond any usable state and return shipping cost exceeds item value
+  - Wrong item received and the wrong item's value is below ₹500 / $15
+
+5.2 Customers Cannot Demand to Keep Items
+Customers do NOT have an automatic right to keep a disputed item AND receive a full refund for items above ₹500 / $15. Such requests are evaluated case-by-case and approved only in the circumstances in Section 5.1. Support agents must not approve "keep and refund" requests for higher-value items without escalation to the Dispute Resolution team.
+
+5.3 Customer Claiming Late Delivery AND Quality Damage
+For perishable items, a customer claiming both late delivery AND quality deterioration (e.g., "my order arrived late and the food has melted / spoiled") is entitled to:
+  - A full refund OR replacement
+  - Does NOT need to return the item
+  - Must submit photo evidence within 24 hours of delivery
+  - Must NOT be required to prove which of the two factors (late delivery vs. transit conditions) caused the damage — ShopNest assumes responsibility for delivery quality under its service promise
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 6: AUTHENTICITY DISPUTES
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+6.1 Counterfeit / Inauthentic Item Claim
+If a customer believes they have received a counterfeit or inauthentic product:
+  - Must be reported within 30 days of delivery
+  - Claim is escalated to ShopNest's Brand Protection team
+  - Third-party verification may be required for high-value items (branded electronics, luxury goods)
+  - Verified counterfeit: full refund, item confiscated, seller account suspended pending investigation
+
+6.2 Brand Protection Program
+ShopNest operates a Brand Protection Program with 200+ brands. For items under the Brand Protection Program:
+  - Brand partner may directly verify authenticity via serial number, QR code, or product submission
+  - Refund is expedited if the brand confirms the item is inauthentic
+  - See shopnest.com/brand-protection for participating brands
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 7: DISPUTE RESOLUTION TIMELINES
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+7.1 Target Resolution Times
+  - Damaged item (evidence sufficient): 3 business days
+  - Wrong item received: 5 business days
+  - Missing item: 5–7 business days (including investigation)
+  - Counterfeit claim: 10–14 business days (verification time required)
+  - Perishable disputes: 1–2 business days (priority processing)
+
+7.2 Escalation for Unresolved Disputes
+If a dispute remains unresolved after the target resolution time:
+  - Customer may escalate to ShopNest Resolution Center (resolution.shopnest.com)
+  - Resolution Center has authority to override individual dispute team decisions
+  - Further escalation to consumer forums is available per POL-001 Section 9.3
+
+END OF DOCUMENT — POL-005 v3.3
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 8: EVIDENCE STANDARDS — DETAILED GUIDANCE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+8.1 Photo Evidence Requirements in Detail
+Photos submitted for dispute claims must meet the following minimum standards to be accepted:
+  - Resolution: minimum 720p (any modern smartphone camera meets this)
+  - Lighting: item must be clearly visible; dark or blurry photos will result in a request for re-submission
+  - Completeness: the specific damage or issue must be clearly shown, not just the general item
+  - Authenticity: photos must not be stock images or images downloaded from the internet; metadata review may be conducted
+
+8.2 Video Evidence
+For high-value items (above ₹5,000 / $150) and for disputes involving complex damage claims, ShopNest strongly recommends submitting a short video (30–90 seconds) showing the item and the issue. Video evidence significantly reduces investigation time and improves claim approval rates. Video must show: the outer package, the ShopNest label, the item as unpacked, and a clear demonstration of the damage or issue.
+
+8.3 Unboxing Video Policy
+ShopNest encourages customers purchasing high-value items to record an unboxing video. While not mandatory, an unboxing video provides the strongest possible evidence for damage or missing item claims, as it shows the condition of the item at the exact moment of first opening. Customers who have an unboxing video showing damage or missing items will receive expedited dispute resolution (typically 1 business day).
+
+8.4 Evidence Submission Deadline
+All dispute evidence must be submitted within the reporting window for the relevant dispute type:
+  - Perishables: 24 hours from delivery
+  - Standard items (damaged, wrong): 48–72 hours from delivery (specified by dispute type)
+  - Missing items: 48 hours from delivery
+  Late evidence submission will result in the dispute being evaluated on available evidence, which may result in denial.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 9: DISPUTE OUTCOMES AND CUSTOMER CHOICES
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+9.1 Customer Rights in Choosing Resolution
+Once a dispute is confirmed valid, the customer always has the right to choose between:
+  (a) A replacement item (if available in stock)
+  (b) A full refund to original payment method
+  (c) A ShopNest Wallet credit (processed faster than payment method refund)
+ShopNest does NOT default the customer into a resolution type without their explicit choice. An automated email/notification will present the options to the customer.
+
+9.2 Changed Mind After Resolution Is Initiated
+If a customer selects Option A (replacement) and the replacement is already dispatched, the customer cannot change to Option B (refund) without first returning or refusing the replacement delivery. If the customer selects Option B (refund) and the refund is processed, they cannot then request a replacement.
+
+9.3 Repeat Disputes on Same Item
+If a replacement item sent under a dispute resolution is itself damaged or incorrect:
+  - Customer opens a new dispute linked to the original dispute
+  - ShopNest expedites the review given the prior history
+  - On the second occurrence: customer is automatically offered a full refund, regardless of original choice
+  - ShopNest flags the product listing and seller for quality review
+
+9.4 Goodwill Credits for Dispute Delays
+If ShopNest fails to resolve a confirmed dispute within its published target timelines (Section 7.1), ShopNest will automatically issue a ShopNest Wallet goodwill credit of:
+  - ₹50 / $2 per business day of delay beyond the target (max ₹250 / $10)
+  This credit is applied automatically, without the customer needing to request it.
+
+END OF EXPANDED SECTION — POL-005 v3.3

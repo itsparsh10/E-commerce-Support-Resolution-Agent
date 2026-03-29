@@ -1,0 +1,233 @@
+DOCUMENT TITLE: Returns and Refunds Policy
+DOCUMENT ID: POL-001
+VERSION: 4.2
+EFFECTIVE DATE: January 1, 2024
+LAST UPDATED: March 15, 2024
+ISSUING DEPARTMENT: Customer Experience & Policy
+APPLIES TO: All customers purchasing through ShopNest platform (first-party sales)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 1: OVERVIEW AND SCOPE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+ShopNest is committed to customer satisfaction. This policy governs all return and refund requests for items sold and fulfilled directly by ShopNest ("first-party" orders). Items sold by third-party marketplace sellers are subject to the Marketplace Seller Return Policy (POL-006) and may differ significantly from the terms described in this document.
+
+This policy applies to purchases made through ShopNest's website, mobile application, and any authorized ShopNest retail channels. It does not apply to digital goods, software licenses, or subscription services, which are covered under separate policies.
+
+By completing a purchase on the ShopNest platform, the customer acknowledges and agrees to the terms described in this policy. ShopNest reserves the right to amend this policy at any time with 30 days' notice published on the platform. Continued use of the platform after notice constitutes acceptance of the amended terms.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 2: STANDARD RETURN WINDOW
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+2.1 General Return Period
+Customers may initiate a return within 30 calendar days of the confirmed delivery date, as recorded in ShopNest's order management system. The delivery date is determined by the carrier's last-scan confirmation, not the customer's subjective receipt date.
+
+2.2 Extended Return Period (Holiday Season)
+For orders placed between November 15 and December 31 of any calendar year, the return window is extended to 60 calendar days from the date of delivery. This extension applies automatically and does not require customer activation.
+
+2.3 Return Initiation
+All returns must be initiated through the ShopNest self-service return portal at returns.shopnest.com or via the ShopNest mobile application. Returns initiated through any other channel (email, phone, chat) will be accepted for registration but must be confirmed via the official portal before a return merchandise authorization (RMA) number is issued.
+
+An RMA number is mandatory. Shipments received without a valid RMA number will be refused at the warehouse and returned to sender at the customer's expense.
+
+2.4 Return Window Calculation
+The 30-day (or 60-day holiday) window begins on the day after the confirmed delivery date. If the final day of the return window falls on a weekend or a nationally recognized public holiday, the deadline is extended to the next business day.
+
+Example: Item delivered on March 1. Return window closes on March 31. If March 31 is a Sunday, deadline extends to April 1.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 3: ITEM CONDITION REQUIREMENTS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+3.1 Eligible Condition for Return
+To qualify for a full refund, returned items must meet ALL of the following criteria:
+  (a) Unused and in original, undamaged condition
+  (b) In original packaging with all tags, labels, accessories, and documentation intact
+  (c) Not washed, altered, repaired, or modified in any way
+  (d) Free of odors, stains, pet hair, or signs of use
+  (e) Accompanied by proof of purchase (order confirmation email or order number)
+
+3.2 Partial Refund — Opened or Lightly Used Items
+Items returned in opened or lightly used condition — where the item itself is undamaged but original packaging has been removed or damaged — may qualify for a partial refund of 50% to 75% of the original purchase price, at ShopNest's sole discretion based on inspection of the returned item.
+
+Partial refund eligibility applies only to the following categories:
+  - Electronics (excluding audio equipment and personal care devices)
+  - Home appliances
+  - Sporting goods
+  - Apparel (if tags are still attached but outer packaging is missing)
+
+3.3 Items Not Eligible for Partial Refund
+The following categories are NOT eligible for partial refunds under any circumstance. They must be returned unused and in original packaging to receive any refund:
+  - Baby and infant products
+  - Medical devices
+  - Nutritional supplements
+  - All items listed in Section 5 (Non-Returnable Items)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 4: REFUND PROCESSING
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+4.1 Refund Timeline
+Upon receipt and inspection of the returned item at a ShopNest fulfillment center, refunds will be processed within the following timelines:
+  - Credit/debit card payments: 5–7 business days to original payment method
+  - ShopNest Wallet credit: 1–2 business days
+  - Net banking / UPI payments: 5–7 business days
+  - Buy Now Pay Later (BNPL): Refund credited to BNPL account; repayment schedule adjusted by provider within 3–5 business days
+  - Cash on Delivery (COD): Refund issued as ShopNest Wallet credit within 2 business days OR via bank transfer (NEFT/IMPS) within 7–10 business days if customer provides bank details
+
+4.2 Inspection Period
+ShopNest reserves up to 72 hours after receiving a returned item to complete quality inspection before issuing a refund. If the item fails inspection (damaged by customer, missing components, or not as described in return request), ShopNest will notify the customer within 24 hours of the inspection decision. The customer may then choose to:
+  (a) Receive the item back at no charge (reshipping within 5 business days)
+  (b) Accept a reduced partial refund (if applicable per Section 3.2)
+  (c) Dispute the inspection outcome through the ShopNest Resolution Center
+
+4.3 Original Shipping Charges
+Original shipping charges are non-refundable unless the return is due to a ShopNest error (wrong item shipped, item arrived damaged, or item not as described). In those cases, the full shipping charge will be refunded automatically.
+
+4.4 Return Shipping Costs
+For standard returns (buyer's remorse, change of mind, size exchange):
+  - Customers are responsible for return shipping costs
+  - ShopNest provides a discounted prepaid return label at ₹99 (domestic) / $4.99 (US)
+  - Customers may also ship via their own carrier at their own expense
+
+For returns due to ShopNest error or product defect:
+  - ShopNest provides a free prepaid return label
+  - No return shipping cost to the customer
+
+4.5 Restocking Fees
+A restocking fee of 10% of the item's purchase price (maximum ₹500 / $15) may be applied to returns in the following circumstances:
+  - Item returned after 20 days from delivery date (but within the 30-day window)
+  - Item returned in opened condition under Section 3.2
+  - Item is part of a bundle/set and only a portion is returned
+
+No restocking fee applies to returns within the first 20 days for items in original, unused condition.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 5: NON-RETURNABLE ITEMS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+5.1 Absolute Non-Returnable Categories
+The following items are NEVER eligible for return or exchange under any circumstances, regardless of condition, reason, or regional policy:
+
+  (a) Perishable goods — food items, fresh produce, baked goods, dairy products, beverages, and any product with a shelf life of 90 days or fewer. See Perishables Policy (POL-009) for dispute procedures related to damaged or incorrect perishable deliveries.
+
+  (b) Hygiene and personal care items — once opened. This includes but is not limited to: razors, epilators, electric shavers, toothbrushes, toothbrush heads, feminine hygiene products, breast pumps, nasal sprays, ear care products, contact lenses, contact lens solutions, and condoms. Sealed/unopened hygiene items may be returned per standard return terms. See Hygiene Items Policy (POL-011) for detailed definitions.
+
+  (c) Hazardous materials — items classified as flammable, explosive, corrosive, or toxic under applicable shipping regulations.
+
+  (d) Digital content and software — once downloaded, activated, or accessed.
+
+  (e) Customized / personalized items — items engraved, monogrammed, printed, or otherwise customized per customer specification.
+
+  (f) Flowers, live plants, and perishable gifting items.
+
+  (g) Undergarments and intimate apparel — once removed from original sealed packaging.
+
+  (h) Items explicitly marked "Final Sale" at the time of purchase. See Final Sale Policy (POL-010) for details and very limited exceptions.
+
+5.2 Items Non-Returnable Due to Health & Safety Regulations
+Certain items are restricted from return by applicable health and safety laws, regardless of customer preference:
+  - Prescription medications and medical devices requiring prescription
+  - Infant formula (opened)
+  - Baby food (opened)
+  - Dietary supplements (opened)
+
+5.3 Exceptions to Non-Returnable Status
+Even for items listed in Section 5.1 and 5.2, a return and full refund MAY be processed if the customer can demonstrate ALL of the following:
+  (a) The item was delivered in a materially different condition than described (wrong item, visibly damaged, or contaminated)
+  (b) The customer reports the issue within 48 hours of delivery
+  (c) Photographic evidence is submitted through the ShopNest Dispute Portal within 48 hours of delivery
+  (d) The issue is confirmed by ShopNest's Dispute Resolution team
+
+Approval under this exception is at ShopNest's sole discretion and does not set a precedent for future returns.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 6: EXCHANGE POLICY
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+6.1 Size and Variant Exchange
+ShopNest offers free exchanges for size or color variants within the 30-day return window, subject to:
+  - Replacement item being available in stock at time of exchange request
+  - Original item meeting condition requirements in Section 3.1
+  - Exchange limited to the same product (same SKU, different variant)
+
+6.2 Exchange vs. Return + Repurchase
+If the desired exchange variant is out of stock, customers may:
+  (a) Wait for restock (ShopNest will notify customer via email when available, and hold the exchange request for up to 14 days)
+  (b) Process a standard return and receive a refund, then repurchase when stock is available
+
+6.3 Gift Exchanges
+Items received as gifts may be exchanged for ShopNest Wallet credit of equivalent value, provided the item meets return eligibility criteria. A gift receipt or the original order number must be provided. The original purchaser will NOT be notified of gift exchanges.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 7: REGIONAL POLICY VARIATIONS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+7.1 United States — California
+Customers shipping to California addresses are entitled to an additional 15-day return window beyond the standard 30-day policy, for a total of 45 days, as required under California Civil Code Section 1723. This extension applies automatically based on the shipping address on file and cannot be waived.
+
+7.2 United States — Other States
+The standard 30-day return window applies. No state-level extensions apply outside California unless otherwise specified in state-specific addenda published at shopnest.com/legal/regional.
+
+7.3 European Union
+EU customers are entitled to a 14-day right of withdrawal from the date of delivery under EU Directive 2011/83/EU (Consumer Rights Directive), regardless of item category, EXCEPT for the categories explicitly excluded under Article 16 of the Directive (perishables, hygiene items, digital content, customized items). ShopNest's 30-day standard window supersedes the 14-day minimum for non-excluded categories, providing EU customers with the more favorable 30-day window. Refunds for EU withdrawals must be processed within 14 calendar days of ShopNest receiving the returned item.
+
+7.4 India
+The Consumer Protection Act 2019 governs customer rights for Indian orders. ShopNest's standard 30-day return policy meets and exceeds statutory minimum requirements. Cash on Delivery refunds follow the process described in Section 4.1. Customers in India may also escalate unresolved disputes to the National Consumer Helpline (NCH) at 1800-11-4000.
+
+7.5 Conflict Between Regional and Standard Policy
+In all cases of conflict between this standard return policy and regional policy addenda, the provision MORE FAVORABLE to the customer shall apply, unless compliance with both simultaneously is legally impossible.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 8: ABUSE AND FRAUD PREVENTION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+8.1 Return Abuse Detection
+ShopNest monitors return patterns across all customer accounts. Accounts that exhibit patterns consistent with return abuse — including but not limited to: initiating returns on more than 40% of orders over any 6-month period, repeatedly returning items after use, or returning items that do not match what was shipped — may be subject to:
+  - Mandatory photo verification for future returns
+  - Reduced or eliminated return privileges
+  - Account suspension pending review
+  - Permanent account termination in cases of confirmed fraud
+
+8.2 Customer Communication on Abuse
+Support agents must NOT disclose the specific fraud scoring criteria or thresholds to customers. Agents may state that the account is "under review for return eligibility" and escalate to the Trust & Safety team. Do not reveal internal risk scores or flags in customer-facing communications.
+
+8.3 Wardrobing / Wear-and-Return
+ShopNest considers "wardrobing" (purchasing items with intent to use and return) a form of return abuse. Items showing signs of use — removal of tags, worn soles on footwear, makeup marks on clothing, or evidence of temporary installation — will be rejected at inspection and the customer notified. Repeated wardrobing behavior may result in account restrictions.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 9: DISPUTE ESCALATION PATH
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+9.1 First-Level Resolution
+Customers with return or refund disputes should first contact ShopNest Customer Support via:
+  - Live chat: available 24/7 at shopnest.com/support
+  - Phone: 1800-XXX-XXXX (India toll-free), +1-800-XXX-XXXX (US)
+  - Email: support@shopnest.com (response within 48 hours)
+
+9.2 Second-Level Escalation
+If the first-level resolution is unsatisfactory, customers may escalate to the ShopNest Resolution Center at resolution.shopnest.com, providing:
+  - Order number
+  - RMA number (if a return was initiated)
+  - Description of the dispute
+  - Supporting evidence (photos, screenshots, communication history)
+
+Resolution Center decisions are issued within 5 business days and are binding unless the customer escalates to external dispute mechanisms.
+
+9.3 External Dispute Mechanisms
+Customers who remain unsatisfied after Resolution Center review may pursue:
+  - India: National Consumer Disputes Redressal Commission (NCDRC) or state-level forums
+  - US: Better Business Bureau (BBB) or applicable state attorney general
+  - EU: Alternative Dispute Resolution (ADR) entities per EU Regulation 524/2013
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 10: POLICY AMENDMENTS AND VERSION HISTORY
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Version 4.2 (March 15, 2024): Added BNPL refund process in Section 4.1. Clarified restocking fee cap in Section 4.5.
+Version 4.1 (January 1, 2024): Expanded regional policy Section 7 to include India-specific guidance.
+Version 4.0 (July 1, 2023): Restructured non-returnable categories. Added hygiene and perishables cross-references.
+Version 3.5 (January 1, 2023): Extended holiday return window from 45 to 60 days.
+
+END OF DOCUMENT — POL-001 v4.2

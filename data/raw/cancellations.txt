@@ -1,0 +1,220 @@
+DOCUMENT TITLE: Order Cancellation Policy
+DOCUMENT ID: POL-002
+VERSION: 3.1
+EFFECTIVE DATE: January 1, 2024
+LAST UPDATED: February 10, 2024
+ISSUING DEPARTMENT: Customer Experience & Policy
+APPLIES TO: All orders placed through ShopNest platform
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 1: OVERVIEW
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+This policy establishes the rules, timelines, and procedures governing cancellation of orders placed on the ShopNest platform. It covers cancellations initiated by customers as well as cancellations initiated by ShopNest or its marketplace sellers. This policy applies to both first-party orders (fulfilled by ShopNest) and marketplace seller orders, with distinctions noted where applicable.
+
+Customers are strongly encouraged to review their orders carefully before completing checkout. Once an order enters the fulfillment workflow, cancellation becomes progressively more difficult and may not be possible without cost or delay.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 2: CUSTOMER-INITIATED CANCELLATIONS — FIRST-PARTY ORDERS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+2.1 Pre-Processing Cancellation Window
+Customers may cancel a first-party order with no penalty and receive a full refund if the cancellation is initiated BEFORE the order enters the "Processing" status in the ShopNest order management system. The pre-processing window is typically 60 minutes after order placement but may be shorter during peak periods (sale events, holiday seasons) when orders are picked and packed faster.
+
+Customers can check order status in real time on the ShopNest app or website. An order in "Placed" or "Payment Confirmed" status is eligible for immediate self-service cancellation. An order in "Processing," "Packed," or any later status is NOT eligible for self-service cancellation.
+
+2.2 Post-Processing, Pre-Dispatch Cancellation
+After an order enters "Processing" status but before it is dispatched to a carrier:
+  - Customer must contact ShopNest Support immediately
+  - Cancellation is possible only if the warehouse team can intercept the order before it is handed to the carrier
+  - ShopNest cannot guarantee interception at this stage
+  - If interception is successful: full refund issued, no charges
+  - If interception fails: order proceeds to delivery; customer must initiate a return after delivery per POL-001
+
+Success rate of post-processing interception: approximately 40–60% depending on time of day and fulfillment center load.
+
+2.3 Post-Dispatch Cancellation (Order Already Shipped)
+Once an order has been dispatched and a tracking number assigned, cancellation is NOT possible. The order will proceed to delivery. Customer options at this point:
+  (a) Accept delivery and initiate a standard return per POL-001
+  (b) Refuse delivery at the door — the item will be returned to ShopNest and a full refund issued within 7–10 business days of the item returning to the fulfillment center. Note: "Refuse delivery" refunds take longer than standard returns because the carrier must complete the return transit.
+
+2.4 Same-Day Delivery Orders
+For orders placed with Same-Day Delivery, the cancellation window is significantly shorter — typically 15 minutes from order placement — because fulfillment begins immediately. After 15 minutes, same-day orders cannot be cancelled under any circumstances. Customers should only place same-day orders when they are certain of their purchase.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 3: CUSTOMER-INITIATED CANCELLATIONS — MARKETPLACE SELLER ORDERS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+3.1 Marketplace Seller Cancellation Window
+For orders fulfilled by marketplace sellers, the cancellation window and process depend on the individual seller's cancellation settings, which may differ from ShopNest's first-party policy. However, ShopNest mandates that all marketplace sellers must honor customer cancellation requests made within 1 hour of order placement, regardless of the seller's individual policy.
+
+3.2 After the 1-Hour Window
+After 1 hour, marketplace seller cancellation is at the seller's discretion. ShopNest cannot compel a seller to cancel an order after this window. However, customers may:
+  (a) Request cancellation via the ShopNest Marketplace Resolution Center
+  (b) If the seller denies cancellation, accept delivery and initiate a return under the seller's return policy (see POL-006 — Marketplace Seller Return Policy)
+
+3.3 Seller Cancellation Rate Policy
+ShopNest monitors and publishes seller cancellation rates. Sellers who cancel orders at a rate exceeding 2.5% of total orders in any 30-day period face seller account penalties including reduced visibility and potential suspension. This provides an incentive for sellers to fulfill orders rather than cancel them arbitrarily.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 4: CANCELLATION REFUND TIMELINES
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+4.1 Pre-Processing Cancellation Refunds
+  - Credit/debit card: 3–5 business days to original payment method
+  - ShopNest Wallet: immediate (within 1 hour)
+  - UPI/Net banking: 3–5 business days
+  - COD orders: No charge is collected at the time of order placement, so no refund is required for pre-dispatch cancellation. If the customer paid a booking fee (applicable for some high-value COD orders), the fee is refunded to ShopNest Wallet within 2 business days.
+
+4.2 Post-Dispatch / Refused Delivery Refunds
+  - All payment methods: 7–10 business days after the item is confirmed received at ShopNest fulfillment center
+  - ShopNest Wallet option: 2–3 business days after item is received
+
+4.3 Partial Orders / Multi-Item Orders
+If a customer wishes to cancel only some items in a multi-item order:
+  - Each item may have a different fulfillment status; cancellation eligibility is assessed per item
+  - Partial cancellations do not affect the fulfilment of remaining items unless they are part of a bundle
+  - Bundle orders must be cancelled in full; partial bundle cancellations are not permitted
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 5: SHOPNEST-INITIATED CANCELLATIONS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+5.1 Circumstances for ShopNest-Initiated Cancellation
+ShopNest may cancel an order at its sole discretion in the following circumstances:
+  (a) Item is out of stock or discontinued after order placement
+  (b) Pricing error — item was listed at an incorrect price due to a technical error; ShopNest reserves the right to cancel and will not be obligated to fulfil orders at erroneous prices
+  (c) Payment verification failure — payment cannot be confirmed after 24 hours
+  (d) Suspected fraud — the order is flagged by the fraud prevention system; see POL-012 (Fraud Prevention Policy)
+  (e) Shipping restrictions — item cannot be shipped to the delivery address due to carrier restrictions, regulatory prohibitions, or hazardous materials classification
+  (f) Force majeure — natural disasters, regulatory actions, strikes, or other events beyond ShopNest's control
+
+5.2 Customer Notification
+In all ShopNest-initiated cancellations, the customer will be notified via:
+  - Email to registered address (within 2 hours of cancellation decision)
+  - In-app notification
+  - SMS to registered mobile number
+
+The notification will include: reason for cancellation (at a general level), refund timeline, and alternative purchase suggestions where applicable.
+
+5.3 Refund for ShopNest-Initiated Cancellation
+ShopNest-initiated cancellations result in a full refund of the purchase price including any shipping charges paid, delivered within 3–5 business days to the original payment method. Additionally, customers may receive a ShopNest voucher (₹100–₹500 / $5–$20 value) as a goodwill gesture for inconvenience caused by stock or pricing cancellations, at ShopNest's discretion.
+
+5.4 Pricing Error Cancellations — Special Rule
+ShopNest is not obligated to honour orders placed at a price resulting from a clear typographical error (e.g., a ₹15,000 item listed at ₹15). Such orders will be cancelled with a full refund. ShopNest will NOT take legal or financial action against customers who inadvertently place orders at erroneous prices. Customers who place bulk/repeat orders at clearly erroneous prices with intent to exploit the pricing error may be subject to account review under the abuse prevention provisions of POL-001 Section 8.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 6: SUBSCRIPTION ORDER CANCELLATIONS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+6.1 ShopNest Subscribe & Save
+For orders placed through the ShopNest Subscribe & Save program:
+  - Individual subscription deliveries may be skipped or cancelled up to 48 hours before the scheduled dispatch date
+  - Entire subscriptions may be cancelled at any time with immediate effect; no penalty applies
+  - A subscription cancelled after an order has already been dispatched for that cycle will result in the final shipment proceeding; cancellation takes effect from the next scheduled cycle
+
+6.2 ShopNest Prime Membership Cancellation
+ShopNest Prime membership (if applicable) may be cancelled at any time:
+  - Annual membership: Refund prorated for unused months if cancelled within 30 days of renewal. No refund after 30 days of renewal.
+  - Monthly membership: No refund for the current month. Cancellation takes effect at end of current billing period.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 7: DIGITAL GOODS AND SOFTWARE — CANCELLATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+7.1 Pre-Download Cancellation
+Digital goods (ebooks, software license keys, streaming credits) may be cancelled and refunded in full if the cancellation is initiated BEFORE the customer accesses, downloads, or activates the product.
+
+7.2 Post-Download / Post-Activation
+Once a digital product has been downloaded, accessed, or its activation key revealed, NO cancellation or refund is possible under any circumstances. This is consistent with EU Directive 2011/83/EU Article 16(m) and analogous Indian digital goods consumer protection rules.
+
+7.3 Exception — Technical Failure
+If a digital product fails to function as described due to a technical defect on ShopNest's platform (not a customer-side issue), the customer may file a technical dispute within 7 days of purchase. If the defect is confirmed, a full refund or replacement will be issued regardless of download status.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 8: HOW TO CANCEL — STEP BY STEP
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Step 1: Log in to ShopNest account
+Step 2: Navigate to "My Orders"
+Step 3: Select the order to be cancelled
+Step 4: Click "Cancel Order" (visible only if the order is in an eligible cancellation status)
+Step 5: Select cancellation reason from the dropdown menu
+Step 6: Confirm cancellation — a confirmation number will be displayed and emailed
+Step 7: Refund will be processed per the timelines in Section 4
+
+If "Cancel Order" is not visible, the order has progressed beyond the self-service cancellation window. Contact ShopNest Support immediately via live chat for a manual interception attempt.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 9: REGIONAL POLICY VARIATIONS — CANCELLATIONS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+9.1 European Union — Right of Withdrawal
+EU customers have a 14-day right of withdrawal from the date of receiving an item, which effectively functions as a post-delivery cancellation right. This right is established by EU Directive 2011/83/EU and cannot be waived. It applies even after the order has been dispatched and delivered, provided the item category is not excluded under Article 16. Exercising the right of withdrawal requires the customer to notify ShopNest within 14 days of delivery and return the item within a further 14 days. ShopNest must process the refund within 14 days of receiving the returned item.
+
+9.2 India — Cooling Off Period
+India does not have a statutory general cooling-off period equivalent to the EU's 14-day right of withdrawal. ShopNest's standard cancellation policy applies. Disputes may be escalated to consumer forums as noted in POL-001 Section 9.3.
+
+9.3 United States
+No federal law mandates a general cooling-off period for online purchases. The FTC's Cooling-Off Rule applies specifically to door-to-door sales and certain other contexts, not to standard e-commerce transactions. ShopNest's cancellation policy governs US orders.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 10: CANCELLATION ABUSE PREVENTION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+10.1 Excessive Cancellation Patterns
+Accounts that cancel more than 30% of placed orders over any 90-day rolling window may be flagged for review. High cancellation rates negatively impact inventory planning and seller operations. ShopNest may, at its discretion:
+  - Remove the ability to place COD orders (requiring prepayment for future orders)
+  - Restrict same-day delivery eligibility
+  - Require payment pre-authorization for orders above a threshold value
+
+10.2 Cancellation for Refund Exploitation
+Placing orders with intent to cancel for promotional value retention (e.g., repeatedly using and then cancelling sign-up vouchers) is prohibited. Promotional credits used in orders that are subsequently cancelled will be forfeited. Vouchers and coupons applied to cancelled orders will not be re-credited to the account unless the cancellation was ShopNest-initiated.
+
+END OF DOCUMENT — POL-002 v3.1
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 11: EDGE CASES AND TRICKY CANCELLATION SCENARIOS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+11.1 Customer Wants to Cancel Because Price Dropped
+A customer who sees the price of their ordered item drop after placing an order is NOT entitled to cancel and repurchase at the lower price. Options available to the customer:
+  - If within 7 days of purchase: request a price drop credit per POL-004 Section 6.2 (credited to ShopNest Wallet, not refund to original payment method)
+  - If the order has not yet been dispatched and the customer wants to cancel anyway: cancellation is available per standard cancellation rules, but price drop alone is not a special-priority reason for cancellation
+
+11.2 Customer Wants to Cancel Because They Found a Better Price Elsewhere
+ShopNest does not offer price matching against competitors (POL-004 Section 6.1). A customer wanting to cancel because of a competitor price is treated as a standard buyer's remorse cancellation, subject to standard cancellation eligibility per Section 2. There is no expedited or guaranteed cancellation path on this basis.
+
+11.3 Cancellation After Applying a Promo Code
+If an order with a coupon code applied is cancelled:
+  - Customer-specific single-use coupons: restored to account if cancelled before dispatch
+  - General circulation coupons: not restored
+  - Expired coupons used at time of purchase: not restored (they remain expired)
+  - See POL-004 Section 4.2 for full coupon cancellation rules
+
+11.4 Partial Cancellation of a Subscription Order
+If a customer wants to cancel only certain items from a Subscribe & Save order (not the entire subscription):
+  - Individual items can be removed from the subscription for future cycles
+  - For the current in-progress cycle: if the item has already entered "Processing" status, it cannot be removed from this cycle's order — it must be returned after delivery
+  - If the item is not yet in "Processing": it can be removed from the current cycle's order through the Subscription Management portal
+
+11.5 High-Value Order Cancellation — Special Verification
+For orders above ₹25,000 / $500, cancellation requests must be verified by an additional authentication step (OTP sent to registered mobile number or email). This is a fraud prevention measure. Agents assisting with high-value cancellations must initiate this verification step before processing, even if the customer's identity appears verified through standard login.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 12: CANCELLATION INTERACTION WITH SHIPPING POLICIES
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+12.1 Express / Same-Day Orders — Cancellation Urgency
+For express and same-day orders, the cancellation window is extremely tight:
+  - Express: cancellation must be initiated within 30 minutes of order placement; after that, the order is almost certainly in the "Processing" or "Packed" state
+  - Same-day: 15-minute cancellation window (Section 2.4)
+  - Support agents receiving a live chat or call from a customer wanting to cancel an express/same-day order should treat this as an urgent interception request and escalate to the fulfillment center immediately, regardless of queue position
+
+12.2 Cancellation During Peak / Sale Events
+During major sale events (ShopNest Grand Sale, Big Day Sale), fulfillment speed increases significantly. Pre-processing cancellation windows may be as short as 15–20 minutes (even for standard orders) due to accelerated picking and packing. Customers who place orders during sale events and immediately want to cancel should be advised to use self-service cancellation on the app immediately — waiting to call or chat will likely result in the order progressing past the cancellation window.
+
+12.3 Failed Payment — Auto-Cancellation
+If a payment fails (card declined, UPI timeout, net banking failure) and the customer does not complete payment within 24 hours, the order is automatically cancelled. No action by the customer or agent is required. The customer is notified via email/SMS. If the customer wants to re-order, they must place a new order at the then-current price (which may have changed from the original order price if a sale has ended).
+
+END OF EXPANDED SECTION — POL-002 v3.1

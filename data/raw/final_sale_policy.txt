@@ -1,0 +1,197 @@
+DOCUMENT TITLE: Final Sale Policy
+DOCUMENT ID: POL-010
+VERSION: 1.9
+EFFECTIVE DATE: January 1, 2024
+LAST UPDATED: January 20, 2024
+ISSUING DEPARTMENT: Customer Experience & Commercial
+APPLIES TO: All items designated as "Final Sale" on ShopNest
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 1: WHAT IS A FINAL SALE ITEM
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1.1 Definition
+A "Final Sale" item is a product listed on ShopNest with the explicit designation "Final Sale" or "Non-Returnable" prominently displayed on the product listing page, at checkout, and on the order confirmation. Final Sale designation is applied to:
+
+  - Clearance items deeply discounted (typically 60% off or more)
+  - End-of-season merchandise being discontinued
+  - Items from overstocked or liquidation lots
+  - Certain limited-edition or special-release products
+  - Items the seller has explicitly designated as non-returnable
+  - Bundled value packs where the total price is significantly below individual component prices
+
+1.2 Customer Acknowledgment
+At checkout, if a cart contains Final Sale items, the customer must actively click "I understand this item is Final Sale and cannot be returned or exchanged" before completing the purchase. This acknowledgment is logged in the order record. Without this acknowledgment, the purchase cannot be completed.
+
+1.3 Final Sale Label Visibility
+The Final Sale designation is prominently shown:
+  - On the product listing page in a red badge labeled "FINAL SALE — No Returns"
+  - In the cart before checkout
+  - At the payment screen
+  - On the order confirmation email
+  - On the packing slip included with the shipment
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 2: NO RETURN, NO REFUND, NO EXCHANGE RULE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+2.1 Absolute No-Return Rule
+Final Sale items are NOT eligible for return, refund, or exchange for ANY reason related to buyer's remorse, change of mind, incorrect sizing, or preference. This includes:
+  - "I changed my mind"
+  - "It doesn't fit"
+  - "I found it cheaper elsewhere"
+  - "I didn't read that it was Final Sale"
+  - "I didn't understand the Final Sale policy"
+  - "I accidentally clicked Final Sale acknowledgment"
+
+2.2 No Exceptions for Customer Pressure
+Support agents must NOT process returns or refunds for Final Sale items based on customer pressure, repeated contacts, social media complaints, or escalation threats, unless the claim falls under the very limited exceptions in Section 3. Customer persistence is not grounds for overriding the Final Sale designation.
+
+2.3 No Exchange Policy
+Final Sale items also cannot be exchanged for different sizes, colors, or variants. Exchanges are treated as a return + repurchase, and since returns are prohibited, exchanges are also prohibited.
+
+2.4 No Price Adjustment
+Final Sale items are not eligible for price drop protection (POL-004 Section 6.2). The deeply discounted price is set at listing time and reflects the clearance nature of the item.
+
+2.5 ShopNest Wallet Credit — Not an Alternative
+ShopNest Wallet credit is NOT available as an alternative resolution for Final Sale returns unless explicitly offered under Section 3. Agents may not offer Wallet credit as a workaround to the no-return rule.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 3: LIMITED EXCEPTIONS TO THE FINAL SALE RULE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Final Sale items MAY receive a return, refund, or replacement ONLY in the following strictly defined situations. All exceptions require supervisor-level authorization and cannot be granted by front-line support agents acting alone.
+
+3.1 Exception 1 — Item Arrived Damaged
+If a Final Sale item arrives in a visibly damaged condition (broken, cracked, torn, non-functional due to transit damage) AND:
+  - The damage is reported within 48 hours of delivery
+  - Photo evidence is submitted via the Dispute Portal
+  - The damage is confirmed by the Dispute Resolution team
+
+Remedy: Replacement (if available) OR full refund at customer's choice. The Final Sale designation does not override the customer's right to receive the item they purchased in non-damaged condition.
+
+3.2 Exception 2 — Wrong Item Delivered
+If the customer receives an item that is materially different from what was ordered (wrong product, wrong size relative to what was listed — not relative to what the customer thinks their size is):
+  - Must be reported within 48 hours
+  - Photo evidence required
+  - Confirmed by Dispute Resolution team
+
+Remedy: Correct item dispatched, or full refund if correct item unavailable.
+
+3.3 Exception 3 — Item Not as Described (Material Misrepresentation)
+If the received item differs materially from the product listing description in a factual and objective way (e.g., listing says "genuine leather," item is PU; listing says "stainless steel," item is aluminum):
+  - Must be reported within 7 days
+  - Photo evidence required
+  - ShopNest's Listing Quality team confirms the misrepresentation
+
+Remedy: Full refund. The seller's listing will be suspended pending correction.
+
+3.4 Exception 4 — Confirmed Counterfeit
+If a Final Sale item is confirmed to be counterfeit by ShopNest's Brand Protection team or a brand partner:
+  - Refund issued in full
+  - Seller account investigated and potentially suspended
+
+3.5 Exception 5 — Safety Defect
+If a Final Sale item has a confirmed safety defect (fire hazard, electrical fault, toxic material, choking hazard for items marketed as child-safe):
+  - Immediate full refund
+  - Batch/lot flagged for investigation
+  - Potential product recall under applicable regulations
+
+3.6 What These Exceptions Do NOT Cover
+  - Cosmetic variations within normal manufacturing tolerance
+  - Size variations within standard size guide tolerance (±1 cm / ±0.5 inch)
+  - Color variations due to monitor/screen calibration
+  - Customer's subjective assessment that the item "looks different" from the listing photos
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 4: FINAL SALE AND REGIONAL LAW INTERACTION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+4.1 European Union
+The EU 14-day right of withdrawal (POL-008 Section 2) does NOT apply to goods made to the consumer's specifications or to goods purchased in a sale where the nature of the sale was clearly communicated. However, under EU law, the sale nature alone (clearance) does NOT override the right of withdrawal — the withdrawal right can only be excluded for specific categories listed in EU Directive 2011/83/EU Article 16.
+
+CRITICAL CONFLICT POINT: Final Sale items that fall into standard apparel, electronics, or home goods categories (not Article 16 exclusions) may still be subject to the EU 14-day right of withdrawal despite the Final Sale designation. ShopNest's position is that the Final Sale no-return term is enforceable within EU law only for Article 16 excluded categories. For standard categories, EU customers MAY have the right to withdraw even from Final Sale purchases.
+
+Support agents handling EU Final Sale return requests for non-Article-16 categories should escalate to the Legal & Compliance team rather than unilaterally denying the request.
+
+4.2 California (US)
+California Civil Code Section 1723 requires that a "No Returns/No Exchanges" policy be conspicuously displayed. ShopNest's Final Sale disclosure (Section 1.3) meets this requirement. The 45-day California extended return window (POL-007 Section 2.1) does NOT override the Final Sale designation for non-defective items, as the Final Sale is a disclosed contractual term at point of sale.
+
+4.3 India
+The Consumer Protection Act 2019 protects consumers from unfair trade practices. A Final Sale designation is permissible under Indian consumer law provided:
+  - It was clearly disclosed before purchase (met — see Section 1.3)
+  - The item is not defective (if defective, consumer protection rights apply regardless)
+  - The sale was not induced by misleading advertising
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 5: SUPPORT AGENT GUIDANCE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+5.1 How to Respond to a Final Sale Return Request
+Step 1: Verify the item is indeed marked Final Sale in the order record.
+Step 2: Verify the customer acknowledged the Final Sale terms at checkout (check order log).
+Step 3: If both confirmed, politely explain that the item is not eligible for return per the Final Sale policy disclosed at the time of purchase.
+Step 4: Ask if the customer has a specific issue (damage, wrong item, etc.) that may qualify under Section 3.
+Step 5: If no exception applies, close the request with a clear explanation. Do NOT offer alternative remedies (coupons, Wallet credit, exchanges) that are not authorized.
+Step 6: If the customer escalates or threatens action: log the escalation, do not make any concessions, and route to Supervisor queue.
+
+5.2 Language to Use
+Recommended response language: "This item was purchased as a Final Sale item and is not eligible for return or refund under ShopNest's Final Sale Policy (POL-010). You acknowledged this at the time of purchase. If you believe the item arrived damaged, wrong, or defective, please let me know so I can assess whether an exception applies."
+
+5.3 Language NOT to Use
+Do not say: "I understand your frustration, let me see what I can do for you." This implies the agent may be able to override the policy, which they cannot. Do not use language suggesting there is flexibility where there is none.
+
+END OF DOCUMENT — POL-010 v1.9
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 6: FINAL SALE — MARKETPLACE SELLER ORDERS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+6.1 Marketplace Seller Final Sale Items
+Marketplace sellers may designate items as Final Sale on ShopNest. For marketplace Final Sale items:
+  - The seller's Final Sale designation must be approved by ShopNest's Listing Review team before the "FINAL SALE" badge is displayed
+  - Sellers cannot retroactively mark an item as Final Sale after a return dispute is opened
+  - The same exceptions in Section 3 apply to marketplace Final Sale items; sellers cannot use Final Sale to escape liability for damaged, wrong, or counterfeit items
+
+6.2 Seller vs. ShopNest Final Sale Conflict
+If a marketplace seller marks an item as Final Sale but the item falls into a category that cannot legally be designated as Final Sale in the customer's jurisdiction (e.g., EU non-Article-16 categories), ShopNest will notify the seller and remove the Final Sale badge from EU-facing listings. The seller is responsible for compliance with local consumer law.
+
+6.3 Refund on Marketplace Final Sale — Exception Approved
+When an exception is approved for a marketplace Final Sale item (damage, wrong item, counterfeit — Section 3), the refund is processed from the seller's escrow held by ShopNest. The seller is notified and debited. The seller cannot dispute a refund that ShopNest issues under an approved exception.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 7: FINAL SALE ITEMS AND PROMOTIONS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+7.1 Coupon Codes on Final Sale Items
+Coupon codes cannot be applied to Final Sale items. Final Sale prices represent the lowest achievable price for that item on ShopNest. The checkout system will automatically reject coupon codes on Final Sale items with an error message: "Coupon cannot be applied to Final Sale items."
+
+7.2 Cashback on Final Sale Items
+ShopNest Coins and ShopNest Wallet cashback are NOT earned on Final Sale purchases. This is because cashback is tied to the return and satisfaction guarantee, which does not apply to Final Sale items.
+
+7.3 Price Drop Protection on Final Sale
+Final Sale items are specifically excluded from the 7-day price drop protection (POL-004 Section 6.2). The price of a Final Sale item may continue to decrease as the clearance cycle continues; this does not entitle the earlier buyer to any price adjustment.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 8: TRICKY SCENARIOS — FINAL SALE DECISION GUIDE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+8.1 Customer Claims They Did Not Know It Was Final Sale
+Resolution: Verify in the order record that the Final Sale badge was displayed and the customer completed the Final Sale acknowledgment checkbox at checkout (mandatory per Section 1.2). If acknowledgment is logged: deny return, cite policy. If acknowledgment is NOT logged (system error): escalate to supervisor — a system failure that prevented the customer from knowingly accepting Final Sale terms may entitle the customer to a standard return.
+
+8.2 Customer Claims Item Was Damaged AND It Was Final Sale
+Resolution: Damage to a Final Sale item qualifies under Exception 1 (Section 3.1). Process the dispute normally via the Dispute Portal. Final Sale does not protect the seller from delivering a broken item.
+
+8.3 Customer Claims Wrong Item AND It Was Final Sale
+Resolution: Wrong item received qualifies under Exception 2 (Section 3.2). The customer did not agree to purchase the wrong item — only the specific listed item. Process dispute normally.
+
+8.4 Customer is in the EU and the Final Sale Item Is Standard Apparel
+Resolution: ESCALATE to Legal & Compliance. Do not approve or deny. EU right of withdrawal may apply even for Final Sale apparel. Per POL-010 Section 4.1, agent cannot resolve this unilaterally.
+
+8.5 Customer Wants Refund Because "Final Sale Price Is Still Too Expensive"
+Resolution: Deny. A customer's subjective valuation of a Final Sale item is not a ground for return. Politely decline and close the ticket.
+
+8.6 Customer Threatens Legal Action or Regulatory Complaint
+Resolution: Do not make concessions under threat. Log the threat in the ticket notes. Provide the customer with the relevant external escalation path (consumer forum, BBB, EU ODR) per the standard dispute escalation process. Route ticket to Supervisor queue for awareness. Do not offer unauthorized refunds to avoid a complaint.
+
+END OF EXPANDED SECTION — POL-010 v1.9

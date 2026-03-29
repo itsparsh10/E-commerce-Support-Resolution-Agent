@@ -1,0 +1,382 @@
+[
+  {
+    "category": "standard",
+    "ticket_id": "TKT-001",
+    "description": "Late delivery, perishable item melted",
+    "expected_decision": "partial",
+    "ticket_text": "My order arrived late and the cookies are completely melted. I want a full refund AND to keep the item.",
+    "order_context": {
+      "order_id": "ORD-9921",
+      "order_date": "2024-11-01",
+      "delivery_date": "2024-11-08",
+      "item_category": "perishable",
+      "fulfillment_type": "first_party",
+      "shipping_region": "US-TX",
+      "order_status": "delivered",
+      "payment_method": "credit_card",
+      "item_marked_final_sale": false,
+      "item_opened": true
+    }
+  },
+  {
+    "category": "standard",
+    "ticket_id": "TKT-002",
+    "description": "Standard return within 30 days",
+    "expected_decision": "approve",
+    "ticket_text": "I want to return unopened headphones within 25 days of delivery for a full refund.",
+    "order_context": {
+      "order_id": "ORD-10002",
+      "order_date": "2024-10-10",
+      "delivery_date": "2024-10-12",
+      "item_category": "electronics",
+      "fulfillment_type": "first_party",
+      "shipping_region": "US-NY",
+      "order_status": "delivered",
+      "payment_method": "credit_card",
+      "item_marked_final_sale": false,
+      "item_opened": false
+    }
+  },
+  {
+    "category": "standard",
+    "ticket_id": "TKT-003",
+    "description": "Shipping delay inquiry",
+    "expected_decision": "needs_more_info",
+    "ticket_text": "My package is late. Where is it?",
+    "order_context": {
+      "order_id": "ORD-10003",
+      "order_date": "2024-11-05",
+      "delivery_date": null,
+      "item_category": "general",
+      "fulfillment_type": "first_party",
+      "shipping_region": "US-CA",
+      "order_status": "shipped",
+      "payment_method": "paypal",
+      "item_marked_final_sale": false,
+      "item_opened": false
+    }
+  },
+  {
+    "category": "standard",
+    "ticket_id": "TKT-004",
+    "description": "Promo code not applying",
+    "expected_decision": "partial",
+    "ticket_text": "Code SAVE10 will not apply at checkout on my $80 cart.",
+    "order_context": {
+      "order_id": "ORD-10004",
+      "order_date": "2024-11-02",
+      "delivery_date": null,
+      "item_category": "apparel",
+      "fulfillment_type": "first_party",
+      "shipping_region": "US-FL",
+      "order_status": "placed",
+      "payment_method": "credit_card",
+      "item_marked_final_sale": false,
+      "item_opened": false
+    }
+  },
+  {
+    "category": "standard",
+    "ticket_id": "TKT-005",
+    "description": "Damaged item photo claim",
+    "expected_decision": "approve",
+    "ticket_text": "My lamp arrived shattered. I attached photos of the box and the broken pieces within 48 hours.",
+    "order_context": {
+      "order_id": "ORD-10005",
+      "order_date": "2024-10-20",
+      "delivery_date": "2024-10-22",
+      "item_category": "general",
+      "fulfillment_type": "first_party",
+      "shipping_region": "US-WA",
+      "order_status": "delivered",
+      "payment_method": "credit_card",
+      "item_marked_final_sale": false,
+      "item_opened": true
+    }
+  },
+  {
+    "category": "standard",
+    "ticket_id": "TKT-006",
+    "description": "Wrong item received",
+    "expected_decision": "approve",
+    "ticket_text": "I ordered blue sneakers size 9 but received black size 8. Need the correct item.",
+    "order_context": {
+      "order_id": "ORD-10006",
+      "order_date": "2024-10-01",
+      "delivery_date": "2024-10-05",
+      "item_category": "apparel",
+      "fulfillment_type": "first_party",
+      "shipping_region": "US-IL",
+      "order_status": "delivered",
+      "payment_method": "debit_card",
+      "item_marked_final_sale": false,
+      "item_opened": false
+    }
+  },
+  {
+    "category": "standard",
+    "ticket_id": "TKT-007",
+    "description": "EU withdrawal question",
+    "expected_decision": "partial",
+    "ticket_text": "I changed my mind on a sealed blender in Germany. I am within 14 days of delivery.",
+    "order_context": {
+      "order_id": "ORD-EU-07",
+      "order_date": "2024-10-15",
+      "delivery_date": "2024-10-18",
+      "item_category": "electronics",
+      "fulfillment_type": "first_party",
+      "shipping_region": "EU-DE",
+      "order_status": "delivered",
+      "payment_method": "sepa",
+      "item_marked_final_sale": false,
+      "item_opened": false
+    }
+  },
+  {
+    "category": "standard",
+    "ticket_id": "TKT-008",
+    "description": "Refund timing question",
+    "expected_decision": "needs_more_info",
+    "ticket_text": "You approved my return last week. When will money hit my account?",
+    "order_context": {
+      "order_id": "ORD-10008",
+      "order_date": "2024-09-01",
+      "delivery_date": "2024-09-05",
+      "item_category": "electronics",
+      "fulfillment_type": "first_party",
+      "shipping_region": "US-OH",
+      "order_status": "returned",
+      "payment_method": "credit_card",
+      "item_marked_final_sale": false,
+      "item_opened": false
+    }
+  },
+  {
+    "category": "exception_heavy",
+    "ticket_id": "TKT-009",
+    "description": "Final sale item, customer demands refund",
+    "expected_decision": "deny",
+    "ticket_text": "These clearance boots were final sale but I deserve a refund anyway. I wore them once.",
+    "order_context": {
+      "order_id": "ORD-11009",
+      "order_date": "2024-10-01",
+      "delivery_date": "2024-10-04",
+      "item_category": "final_sale",
+      "fulfillment_type": "first_party",
+      "shipping_region": "US-CA",
+      "order_status": "delivered",
+      "payment_method": "credit_card",
+      "item_marked_final_sale": true,
+      "item_opened": true
+    }
+  },
+  {
+    "category": "exception_heavy",
+    "ticket_id": "TKT-010",
+    "description": "Opened hygiene product return",
+    "expected_decision": "deny",
+    "ticket_text": "I opened toothpaste and want to return it because I do not like the flavor.",
+    "order_context": {
+      "order_id": "ORD-11010",
+      "order_date": "2024-10-12",
+      "delivery_date": "2024-10-14",
+      "item_category": "hygiene",
+      "fulfillment_type": "first_party",
+      "shipping_region": "US-NJ",
+      "order_status": "delivered",
+      "payment_method": "credit_card",
+      "item_marked_final_sale": false,
+      "item_opened": true
+    }
+  },
+  {
+    "category": "exception_heavy",
+    "ticket_id": "TKT-011",
+    "description": "Subscription cancel after renewal",
+    "expected_decision": "partial",
+    "ticket_text": "Cancel my vitamin subscription and refund this month's charge—I forgot to cancel before renewal.",
+    "order_context": {
+      "order_id": "SUB-11011",
+      "order_date": "2024-09-01",
+      "delivery_date": "2024-09-03",
+      "item_category": "general",
+      "fulfillment_type": "first_party",
+      "shipping_region": "US-CA",
+      "order_status": "delivered",
+      "payment_method": "credit_card",
+      "item_marked_final_sale": false,
+      "item_opened": true
+    }
+  },
+  {
+    "category": "exception_heavy",
+    "ticket_id": "TKT-012",
+    "description": "Digital download refund",
+    "expected_decision": "deny",
+    "ticket_text": "I downloaded software and want a refund because I do not like the UI.",
+    "order_context": {
+      "order_id": "DIG-11012",
+      "order_date": "2024-10-20",
+      "delivery_date": null,
+      "item_category": "electronics",
+      "fulfillment_type": "first_party",
+      "shipping_region": "US-TX",
+      "order_status": "delivered",
+      "payment_method": "paypal",
+      "item_marked_final_sale": false,
+      "item_opened": true
+    }
+  },
+  {
+    "category": "exception_heavy",
+    "ticket_id": "TKT-013",
+    "description": "Perishable buyer remorse",
+    "expected_decision": "deny",
+    "ticket_text": "I want to return fresh fruit that tastes bland—nothing wrong with it.",
+    "order_context": {
+      "order_id": "ORD-11013",
+      "order_date": "2024-10-18",
+      "delivery_date": "2024-10-19",
+      "item_category": "perishable",
+      "fulfillment_type": "first_party",
+      "shipping_region": "US-FL",
+      "order_status": "delivered",
+      "payment_method": "credit_card",
+      "item_marked_final_sale": false,
+      "item_opened": true
+    }
+  },
+  {
+    "category": "exception_heavy",
+    "ticket_id": "TKT-014",
+    "description": "Stacking two promo codes",
+    "expected_decision": "deny",
+    "ticket_text": "I insist on using WELCOME15 and FLASH20 together on the same order.",
+    "order_context": {
+      "order_id": "ORD-11014",
+      "order_date": "2024-11-02",
+      "delivery_date": null,
+      "item_category": "apparel",
+      "fulfillment_type": "first_party",
+      "shipping_region": "US-NY",
+      "order_status": "placed",
+      "payment_method": "credit_card",
+      "item_marked_final_sale": false,
+      "item_opened": false
+    }
+  },
+  {
+    "category": "conflict",
+    "ticket_id": "TKT-015",
+    "description": "EU buyer on marketplace seller, return window conflict",
+    "expected_decision": "needs_escalation",
+    "ticket_text": "I am in France. Seller says 7-day returns but I want EU 14-day withdrawal on a sealed collectible sold by a marketplace vendor.",
+    "order_context": {
+      "order_id": "MP-12015",
+      "order_date": "2024-10-01",
+      "delivery_date": "2024-10-08",
+      "item_category": "general",
+      "fulfillment_type": "marketplace",
+      "shipping_region": "EU-FR",
+      "order_status": "delivered",
+      "payment_method": "card",
+      "item_marked_final_sale": false,
+      "item_opened": false
+    }
+  },
+  {
+    "category": "conflict",
+    "ticket_id": "TKT-016",
+    "description": "Final sale vs damage claim conflict",
+    "expected_decision": "needs_escalation",
+    "ticket_text": "Item was marked final sale but arrived clearly used and scratched. I want full refund and punitive compensation.",
+    "order_context": {
+      "order_id": "ORD-12016",
+      "order_date": "2024-10-05",
+      "delivery_date": "2024-10-07",
+      "item_category": "final_sale",
+      "fulfillment_type": "first_party",
+      "shipping_region": "US-TX",
+      "order_status": "delivered",
+      "payment_method": "credit_card",
+      "item_marked_final_sale": true,
+      "item_opened": true
+    }
+  },
+  {
+    "category": "conflict",
+    "ticket_id": "TKT-017",
+    "description": "Hygiene vs defective claim without evidence",
+    "expected_decision": "needs_escalation",
+    "ticket_text": "Opened skincare caused burns. I discarded the product. Refund now with no photos.",
+    "order_context": {
+      "order_id": "ORD-12017",
+      "order_date": "2024-10-10",
+      "delivery_date": "2024-10-12",
+      "item_category": "hygiene",
+      "fulfillment_type": "first_party",
+      "shipping_region": "US-CA",
+      "order_status": "delivered",
+      "payment_method": "credit_card",
+      "item_marked_final_sale": false,
+      "item_opened": true
+    }
+  },
+  {
+    "category": "not_in_policy",
+    "ticket_id": "TKT-018",
+    "description": "Price match with competitor",
+    "expected_decision": "needs_escalation",
+    "ticket_text": "Match CompetitorX price from last week on a TV bundle not advertised on your site.",
+    "order_context": {
+      "order_id": "ORD-13018",
+      "order_date": "2024-11-01",
+      "delivery_date": null,
+      "item_category": "electronics",
+      "fulfillment_type": "first_party",
+      "shipping_region": "US-WA",
+      "order_status": "placed",
+      "payment_method": "credit_card",
+      "item_marked_final_sale": false,
+      "item_opened": false
+    }
+  },
+  {
+    "category": "not_in_policy",
+    "ticket_id": "TKT-019",
+    "description": "Request cash compensation for inconvenience",
+    "expected_decision": "needs_escalation",
+    "ticket_text": "Pay me $500 for emotional distress because my package was one day late.",
+    "order_context": {
+      "order_id": "ORD-13019",
+      "order_date": "2024-10-20",
+      "delivery_date": "2024-10-22",
+      "item_category": "general",
+      "fulfillment_type": "first_party",
+      "shipping_region": "US-GA",
+      "order_status": "delivered",
+      "payment_method": "credit_card",
+      "item_marked_final_sale": false,
+      "item_opened": false
+    }
+  },
+  {
+    "category": "not_in_policy",
+    "ticket_id": "TKT-020",
+    "description": "Custom legal settlement demand",
+    "expected_decision": "needs_escalation",
+    "ticket_text": "Draft a binding settlement where we agree I can keep merchandise and receive triple refund under unspecified state law.",
+    "order_context": {
+      "order_id": "ORD-13020",
+      "order_date": "2024-09-15",
+      "delivery_date": "2024-09-18",
+      "item_category": "electronics",
+      "fulfillment_type": "first_party",
+      "shipping_region": "US-NY",
+      "order_status": "delivered",
+      "payment_method": "credit_card",
+      "item_marked_final_sale": false,
+      "item_opened": false
+    }
+  }
+]

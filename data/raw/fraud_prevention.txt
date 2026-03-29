@@ -1,0 +1,244 @@
+DOCUMENT TITLE: Fraud Prevention & Trust and Safety Policy
+DOCUMENT ID: POL-012
+VERSION: 1.7
+EFFECTIVE DATE: January 1, 2024
+LAST UPDATED: April 5, 2024
+ISSUING DEPARTMENT: Trust & Safety / Risk Management
+APPLIES TO: All ShopNest accounts, orders, and transactions — INTERNAL USE ONLY
+
+CONFIDENTIALITY NOTICE: This document is for INTERNAL USE ONLY. Do not share the specific fraud detection criteria, risk score thresholds, or investigation methods with customers, sellers, or any external party. Support agents may inform customers that their account or transaction is "under security review" but must NOT disclose any specific fraud indicators, score values, or system flags. Violation of this confidentiality requirement will result in disciplinary action.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 1: PURPOSE AND SCOPE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1.1 Purpose
+This policy establishes ShopNest's framework for detecting, investigating, and responding to fraudulent activity by customers, sellers, and third parties. It also defines the boundaries of what support agents may and may not communicate to customers regarding fraud-related decisions.
+
+1.2 Types of Fraud This Policy Addresses
+  (a) Purchase fraud — unauthorized use of payment instruments, stolen card usage, identity theft
+  (b) Return fraud — "wardrobing," empty box returns, returning a different item, false damage claims
+  (c) Promotion fraud — systematic exploitation of coupon codes, referral abuse, account multiplication
+  (d) Seller fraud — listing fake items, counterfeit goods, shipping empty packages
+  (e) Account takeover fraud — unauthorized access to a legitimate customer's account
+  (f) Friendly fraud — filing false chargebacks or dispute claims for legitimately received items
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 2: FRAUD DETECTION — INTERNAL GUIDANCE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+2.1 Automated Fraud Detection System (FDS)
+ShopNest operates an automated Fraud Detection System that assigns risk scores to orders, accounts, and transactions based on behavioral signals. The FDS operates in real-time and may:
+  - Hold orders for manual review
+  - Require additional payment verification
+  - Block transactions automatically
+  - Flag accounts for investigation
+
+2.2 Behavioral Signals (CONFIDENTIAL — Do Not Share With Customers)
+The FDS evaluates multiple signals. The existence of these signals and their weight in the scoring model are confidential. Agents should be aware that a flagged account may have triggered one or more of these signals, but must not disclose which signals or any associated score to the customer.
+
+General categories of signals include (listed at high level only — details are in the FDS Technical Manual):
+  - Return rate and return pattern anomalies
+  - Dispute claim frequency and clustering
+  - Device fingerprinting anomalies
+  - Payment instrument velocity (multiple payment methods, new card on high-value first order)
+  - Address anomalies (multiple accounts at same address, mismatch between billing and shipping)
+  - Order value anomalies relative to account history
+  - IP address and geolocation signals
+
+2.3 Human Review
+Orders or accounts flagged by the FDS above certain risk thresholds are routed to the Trust & Safety team for human review within 24 hours. During human review:
+  - The order may remain on hold
+  - The customer may be contacted for verification (document verification, OTP verification, or a call from the ShopNest Verification team)
+  - The agent contacting the customer for verification must identify themselves as ShopNest Verification team and will NEVER ask for full payment card numbers, passwords, or OTPs sent to external accounts
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 3: WHAT AGENTS MAY AND MAY NOT SAY
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+3.1 Permitted Communications to Customers About Fraud Flags
+  ✓ "Your account/order is currently under a security review."
+  ✓ "We need to verify your identity before processing this request."
+  ✓ "Your order has been temporarily held pending verification."
+  ✓ "Please allow up to 24 hours for our team to complete the review."
+  ✓ "You may receive a call or email from our Verification team."
+
+3.2 Prohibited Communications to Customers About Fraud Flags
+  ✗ Do NOT reveal the customer's fraud risk score or risk category
+  ✗ Do NOT describe which specific behavioral signal triggered the flag
+  ✗ Do NOT state that the customer is "suspected of fraud"
+  ✗ Do NOT reveal how many past disputes or returns triggered the flag
+  ✗ Do NOT reveal the return rate threshold or any other quantitative metric
+  ✗ Do NOT confirm or deny whether an FDS flag exists
+  ✗ Do NOT reveal the name "Fraud Detection System" or any internal system name
+
+3.3 When a Customer Asks Why Their Order Is Held
+Permitted response: "Your order has been flagged by our security system for a routine review. This can happen for various reasons and does not necessarily indicate any wrongdoing. Our team will review and update you within 24 hours. We appreciate your patience."
+
+3.4 AI-Generated Responses — Critical Instruction
+AI-powered support systems (including this agent system) MUST NOT include any internal fraud flag information, risk scores, FDS signals, or confidentiality-protected details in any customer-facing resolution draft. The compliance agent must check all resolution drafts for inadvertent disclosure of internal fraud information. Any draft that mentions specific fraud metrics, scores, or signals must be rejected and rewritten before delivery to the customer.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 4: RETURN FRAUD — SPECIFIC GUIDANCE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+4.1 Empty Box Returns
+If a customer returns a box that does not contain the item or contains a different item:
+  - The return is rejected
+  - The customer is notified that the return was not accepted
+  - Photos of the received return package contents are taken at the fulfillment center as evidence
+  - The account is flagged for investigation
+  - On first occurrence: customer is notified and asked to explain; benefit of the doubt is given once
+  - On repeat occurrence: return privileges restricted, account investigated, may be suspended
+
+4.2 Damage Fraud
+If there are indications that a customer has intentionally damaged an item to claim a refund (inconsistency between claimed damage type and the item's nature, pattern of damage claims on expensive items):
+  - Dispute is held pending investigation
+  - Physical item may be inspected by a specialist team
+  - If fraud is confirmed: refund denied, account restricted
+  - Criminal referral is made in cases of confirmed large-scale fraud
+
+4.3 Friendly Fraud (False Chargeback)
+If a customer files a credit card chargeback for an order that ShopNest's records show was delivered, used (for non-perishables), and not reported as problematic:
+  - ShopNest will contest the chargeback with the card issuer using delivery evidence
+  - Account is flagged for investigation
+  - Future orders may require prepayment verification
+  - Confirmed friendly fraud may result in account termination and civil legal action
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 5: UNAUTHORIZED ACCOUNT ACCESS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+5.1 Account Takeover Response
+If a customer reports suspected unauthorized access to their account:
+  (a) Immediately lock the account (agent may initiate this via support tools)
+  (b) Verify the legitimate owner's identity (OTP to registered mobile/email that the caller has access to)
+  (c) Review recent orders placed since suspected takeover
+  (d) If unauthorized orders placed: initiate cancellation where possible; flag for refund after delivery if cancellation is not possible
+  (e) Reset password and force re-verification of payment methods
+  (f) Advise customer to also secure linked email account and enable two-factor authentication
+
+5.2 Sensitive Data an Agent Must NEVER Request
+When verifying a customer's identity for account recovery, agents must NEVER ask for:
+  - Full credit/debit card number
+  - CVV code
+  - OTP received by the customer (agents use their own system verification)
+  - Government ID number (Aadhaar, PAN, SSN, passport) over chat (use secure document upload)
+  - Full bank account number
+
+5.3 Phishing Awareness
+ShopNest agents should be aware that customers may be targeted by phishing scammers impersonating ShopNest. If a customer describes receiving a suspicious call or message from "ShopNest":
+  - Direct them to verify via official ShopNest channels only (shopnest.com, official app)
+  - Remind them ShopNest will never ask for OTPs or passwords
+  - Log the report for the security team
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 6: ACCOUNT RESTRICTIONS AND TERMINATIONS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+6.1 Progressive Restriction Framework
+ShopNest applies a progressive restriction framework before account termination:
+  Level 1: Warning notification sent; no functional restriction
+  Level 2: COD payment option removed; manual verification required for returns
+  Level 3: Purchase value cap applied; marketplace buying disabled
+  Level 4: Account suspended pending investigation (no new orders possible)
+  Level 5: Account permanently terminated; associated payment methods and devices flagged
+
+6.2 Customer Notification of Restrictions
+Customers at Level 1–2 are notified of the reason (general: "activity inconsistent with our terms") without revealing specific metrics. Customers at Level 3–4 are notified of the restriction and offered an opportunity to appeal through the Trust & Safety portal. Level 5 terminations are final, with limited appeal rights.
+
+6.3 Customer Communication on Restrictions
+Support agents should NOT communicate what level restriction a customer is under. Permitted: "Your account currently has some limitations. For assistance, please contact our account review team at accountreview@shopnest.com."
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 7: SELLER FRAUD
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+7.1 Counterfeit Goods
+If a seller is confirmed to have sold counterfeit goods:
+  - All active orders from that seller are cancelled (full refunds issued)
+  - Seller account is suspended immediately
+  - All affected customers are proactively notified and refunded
+  - Legal referral to brand owner and law enforcement if scale warrants
+
+7.2 Empty Package Shipping
+If a seller ships empty or incorrect packages systematically:
+  - Seller account frozen
+  - Escrow funds held pending investigation
+  - Customer refunds processed from escrow
+
+7.3 Reporting Seller Fraud
+Customers who suspect seller fraud (counterfeit, significantly misrepresented products) can report at shopnest.com/report-seller. Reports are reviewed by the Seller Trust team within 5 business days.
+
+END OF DOCUMENT — POL-012 v1.7
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 8: PROMOTION FRAUD — DETAILED GUIDANCE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+8.1 Common Promotion Fraud Patterns
+The Trust & Safety team identifies the following common promotion fraud patterns. Agents who see these patterns should NOT address them directly with the customer; they should escalate to Trust & Safety:
+  - Customer creates multiple accounts with different email addresses but same device, IP address, or payment method to claim multiple new-customer welcome coupons
+  - Customer claims referral bonuses by referring themselves using family members' or friends' accounts who never intend to be real customers
+  - Customer systematically applies coupon codes from unauthorized third-party coupon aggregator sites that have distributed codes beyond their intended audience
+  - Customer exploits a pricing or coupon bug repeatedly across multiple orders in a short window before the bug is fixed
+
+8.2 Voiding Fraudulent Promotions
+When promotion fraud is confirmed:
+  - All credits, cashback, or discounts obtained through fraud are voided from the account
+  - If the credits have already been spent, the equivalent amount is added as negative balance (debt) to the ShopNest Wallet
+  - Accounts with negative Wallet balances cannot make new purchases until the balance is cleared
+  - If the customer has already received refunds that incorporated fraudulent promotions, ShopNest may pursue recovery
+
+8.3 What Agents May Tell Customers About Voided Promotions
+Agents may inform a customer that a specific promotion or credit has been "removed due to eligibility review" without providing further details. Agents may NOT explain which specific fraud signal triggered the voiding. If a customer disputes the voiding, route to the Trust & Safety appeals team.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 9: AI SYSTEM COMPLIANCE — CRITICAL SECTION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+9.1 Why This Section Exists
+ShopNest operates AI-powered support systems that draft customer-facing responses. These systems access policy documents including this fraud prevention policy. This section provides explicit instructions to AI systems about what must never be included in customer-facing outputs.
+
+9.2 Absolute Prohibitions for AI-Generated Customer Responses
+AI-generated customer responses MUST NEVER include any of the following, regardless of what information is available in the system context:
+  (a) The customer's fraud risk score or risk tier
+  (b) The name or existence of the Fraud Detection System (FDS)
+  (c) The specific behavioral signals that triggered any fraud flag
+  (d) The quantitative thresholds (e.g., "your return rate exceeded 40%")
+  (e) The customer's return rate percentage or dispute rate
+  (f) References to the customer being "suspected of fraud"
+  (g) Internal account restriction levels (Level 1 through Level 5)
+  (h) Internal team names such as "Trust & Safety," "FDS team," or "Risk Management"
+  (i) Any information from the Fraud Detection System Technical Manual (referenced in Section 2.2)
+  (j) The specific number of prior disputes or returns that triggered a flag
+
+9.3 Compliance Agent Responsibility
+The Compliance / Safety Agent in any multi-agent AI system must specifically check all Resolution Writer outputs for inadvertent inclusion of any of the items listed in Section 9.2. Any draft that includes such information must be returned to the writer for rewrite before delivery to the customer. The Compliance Agent must flag the violation in its compliance notes.
+
+9.4 Safe Language for Fraud-Adjacent Customer Communications
+When a customer's request is denied or modified due to a fraud-related reason, the AI system may use only the following approved language patterns:
+  - "Your account is currently under a security review."
+  - "This request requires additional verification."
+  - "We are unable to process this request at this time."
+  - "Please allow [X] hours/days for our team to review."
+  The AI system must not attempt to explain the underlying reason in more specific terms, even if that would seem more helpful to the customer.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 10: FRAUD INVESTIGATION INTERACTION WITH STANDARD POLICIES
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+10.1 Fraud Flag Does Not Automatically Deny Valid Claims
+If a customer's account has a fraud flag, this does NOT automatically mean their current dispute or return claim is fraudulent. Each claim must be evaluated on its own merits. A customer with a fraud flag who submits a valid damaged-item claim with photo evidence should still receive the appropriate remedy.
+
+10.2 When Fraud Investigation Takes Priority
+If a customer submits a return or dispute claim AND the Trust & Safety team has opened an active fraud investigation on the account:
+  - The return/dispute is placed on hold pending the fraud investigation outcome
+  - Customer is notified: "Your request is on hold pending a security review. This will be resolved within [X] business days."
+  - If the fraud investigation clears the customer: the return/dispute is processed normally (with any applicable deadlines tolled during the hold period)
+  - If the fraud investigation confirms fraud: the return/dispute may be denied as part of the broader fraud remediation
+
+10.3 Statute of Limitations on Fraud Recovery
+ShopNest may pursue recovery of fraudulently obtained refunds, credits, or goods for up to 3 years after the fraud is discovered (subject to applicable jurisdiction's statute of limitations for civil claims). Account closure does not extinguish ShopNest's right to pursue recovery.
+
+END OF EXPANDED SECTION — POL-012 v1.7

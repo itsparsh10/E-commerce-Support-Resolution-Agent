@@ -1,0 +1,228 @@
+DOCUMENT TITLE: Hygiene & Personal Care Items Return Policy
+DOCUMENT ID: POL-011
+VERSION: 2.2
+EFFECTIVE DATE: January 1, 2024
+LAST UPDATED: February 1, 2024
+ISSUING DEPARTMENT: Customer Experience & Health/Safety Compliance
+APPLIES TO: All hygiene and personal care product categories on ShopNest
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 1: POLICY RATIONALE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1.1 Health and Safety Basis
+ShopNest's restriction on returns of opened hygiene and personal care items exists to protect the health and safety of all customers. Items that have been opened and used may be contaminated with bacteria, viruses, fungi, skin cells, or other biological material. Accepting and restocking such items — even under the pretense of inspection — poses an unacceptable risk of cross-contamination.
+
+This policy is consistent with:
+  - EU Directive 2011/83/EU Article 16(e): Exclusion of opened hygiene goods from right of withdrawal
+  - India Food Safety and Standards Authority (FSSAI) guidelines on returned personal care products
+  - US FDA guidance on returned cosmetic and personal care products
+
+1.2 Scope of This Policy
+This policy defines which personal care items are covered, what "opened" means, what returns are permitted for sealed items, and how quality disputes are handled for hygiene goods.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 2: COVERED CATEGORIES
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+2.1 Personal Hygiene Items (No Return If Opened)
+The following product categories are covered by this policy. Once any of these items are "opened" as defined in Section 3, they cannot be returned under any circumstances:
+
+Oral Care:
+  - Toothbrushes (manual and electric)
+  - Electric toothbrush replacement heads
+  - Dental floss
+  - Tongue scrapers
+  - Mouthwash (opened)
+  - Teeth whitening kits (if applicator has been used)
+
+Hair Removal:
+  - Razors (cartridge razors, safety razors once used)
+  - Replacement razor cartridges (once removed from packaging)
+  - Epilators (once used)
+  - Wax strips (once removed from packaging)
+  - Depilatory creams (once opened)
+
+Ear and Nasal Care:
+  - Ear drops (once opened)
+  - Nasal sprays (once opened)
+  - Ear cleaning tools (once removed from packaging)
+
+Eye Care:
+  - Contact lenses (once packaging opened)
+  - Contact lens solutions (once opened)
+  - Eye drops (once opened)
+
+Intimate Hygiene:
+  - Condoms and contraceptive devices (once packaging opened)
+  - Feminine hygiene products (menstrual cups, reusable pads — once opened)
+  - Breast pumps and accessories (once opened)
+  - Personal lubricants (once opened)
+
+Skin Care (Opened):
+  - Face washes, cleansers (once opened)
+  - Moisturizers and serums (once opened)
+  - Sunscreens (once opened)
+  - Acne treatments (once opened)
+
+Grooming Devices:
+  - Electric shavers (once first used)
+  - Nose and ear trimmers (once first used)
+  - Hair clippers (once first used)
+
+Baby Hygiene:
+  - Baby wipes (once opened)
+  - Baby oils and lotions (once opened)
+  - Breast milk storage items (once used)
+
+Medical / Quasi-Medical:
+  - Thermometers (once removed from sealed packaging, if no sterile seal present)
+  - Blood pressure monitors (once used) — covered by medical device policy separately
+
+2.2 Personal Care Items That Are NOT Covered
+The following personal care items are NOT restricted from return even when opened, and follow standard return terms (POL-001):
+  - Perfumes and colognes (considered cosmetics, not hygiene items — though see Section 4.2 for condition requirements)
+  - Hair styling tools (curling irons, flat irons, hair dryers) — returned under electronics policy
+  - Makeup and cosmetics — follow standard return policy but with evidence requirements (see Section 4.3)
+  - Loofahs and bath sponges sold sealed
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 3: DEFINITION OF "OPENED"
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+3.1 What Constitutes "Opened"
+For hygiene item return eligibility purposes, an item is considered "opened" when ANY of the following has occurred:
+  - The factory seal (shrink wrap, heat seal, tamper-evident sticker) has been broken or removed
+  - The primary packaging (tube cap removed, bottle pump depressed, jar lid unscrewed) has been accessed
+  - The item has made physical contact with any part of the human body
+  - The item has been used for its intended purpose (even once)
+  - The individual components of a kit have been separated from sealed packaging (e.g., replacement heads removed from blister pack)
+
+3.2 What Does NOT Constitute "Opened"
+  - Outer shipping box opened (without breaking product factory seal)
+  - Product examined through transparent packaging without breaking seal
+  - Barcode sticker removed from outer packaging
+
+3.3 Disputed "Opened" Status
+If a customer claims an item has NOT been opened and wishes to return it, and there is ambiguity:
+  - ShopNest may request a photo of the factory seal in place
+  - If the factory seal is intact and verifiable from the photo, the item qualifies as "sealed" and can be returned
+  - If the seal status cannot be verified from photos, ShopNest defaults to the "opened" classification for hygiene safety reasons
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 4: SEALED HYGIENE ITEMS — RETURN ELIGIBILITY
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+4.1 Sealed Hygiene Items
+Hygiene items that remain SEALED (factory seal intact) may be returned under the standard 30-day return window (POL-001), subject to the following:
+  - Item must be in original packaging with all seals intact
+  - Proof of purchase required
+  - Return shipping is customer's responsibility (standard return rules apply)
+
+4.2 Sealed Perfumes and Colognes — Special Condition
+Sealed perfumes and colognes may be returned. If the outer cellophane has been removed but the bottle and spray cap remain untouched, this is treated as "sealed" for return purposes. If the spray has been used even once, the item is considered "opened" and non-returnable.
+
+4.3 Cosmetics — Condition Requirements
+Makeup and cosmetics are not hygiene items under this policy but do have specific condition requirements for returns:
+  - Liquid foundations, concealers, lipsticks: returnable if factory-sealed (unused)
+  - If opened: returnable only if a defect or allergy reaction is reported with documentation (see Section 5)
+  - Eyeshadow palettes: returnable if no powders have been disturbed and the magnetic closure is intact
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 5: QUALITY AND DEFECT DISPUTES — HYGIENE ITEMS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+5.1 Defective Hygiene Items
+Even if a hygiene item has been opened, a defect or quality dispute may be filed if:
+  - The item malfunctioned due to a manufacturing defect (e.g., electric shaver motor failure, epilator head cracked on first use)
+  - The item was contaminated, visibly expired, or moldy upon opening (factory contamination)
+  - The item caused an adverse reaction (allergic reaction, chemical burn) that can be medically documented
+
+5.2 Process for Defective Hygiene Item Disputes
+  - File via ShopNest Dispute Portal within 7 days of first use (or within 7 days of discovering the defect)
+  - Provide photos of the defect and the item
+  - For adverse reaction claims: provide medical documentation from a licensed healthcare provider
+
+5.3 Resolution for Confirmed Defects
+  - Replacement of the same sealed item (if manufacturing defect)
+  - Full refund if replacement is not available or customer prefers
+  - Adverse reaction with medical documentation: full refund + escalation to product safety team for investigation
+  - Customer does NOT need to return defective hygiene items for safety and hygiene reasons
+
+5.4 What Does NOT Qualify as a Defect
+  - Skin irritation without medical documentation (subjective skin sensitivity is not a manufacturing defect)
+  - Dissatisfaction with scent, texture, color, or formulation
+  - Items that did not achieve the advertised result (e.g., "this moisturizer didn't reduce my wrinkles") — marketing claims vs. product defects are evaluated separately
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 6: WRONG ITEM / WRONG VARIANT — HYGIENE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+6.1 Wrong Hygiene Item Received
+If a customer receives the wrong hygiene item (e.g., ordered toothbrush Model A, received Model B):
+  - Standard wrong item dispute process applies (POL-005 Section 3)
+  - Customer does NOT need to open the received wrong item to claim a dispute
+  - If the wrong item was opened (customer did not notice it was wrong until after opening): still qualifies for wrong item remedy, but the wrong item need not be returned for hygiene safety
+
+6.2 Wrong Variant — Special Case
+If the correct product was sent but in the wrong variant (e.g., wrong scent, wrong strength, wrong pack size):
+  - If still sealed: standard return applies
+  - If opened: the customer may still file a wrong variant dispute if the variant difference is material (e.g., 5% vs. 10% medication strength) — resolved on case-by-case basis by Dispute team
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 7: MARKETPLACE SELLER — HYGIENE ITEMS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+7.1 Marketplace Sellers Must Comply
+Marketplace sellers on ShopNest selling hygiene items must comply with this policy. Sellers cannot offer more lenient terms (e.g., "returns accepted on opened hygiene items") as this creates health and liability risks for the platform.
+
+7.2 Sellers Cannot Restrict More Than This Policy
+Marketplace sellers also cannot make terms more restrictive than this policy in ways that harm consumers — for example, sellers cannot refuse to accept returns on SEALED hygiene items that are clearly within the return window.
+
+END OF DOCUMENT — POL-011 v2.2
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 8: EDGE CASES AND TRICKY SCENARIOS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+8.1 Customer Returns an Opened Hygiene Item Claiming It Was a Gift and Never Used
+Resolution: The policy does not distinguish between the purchaser and a gift recipient. Once opened, the item cannot be returned regardless of whether the customer personally used it or it was gifted. The no-return rule for opened hygiene items is absolute for health and safety reasons. Deny the return.
+
+8.2 Customer Claims the Item Was Defective But Has No Proof
+Resolution: Ask the customer to provide photographic evidence of the defect and describe the malfunction in detail via the Dispute Portal (Section 5.2). If the defect is plausible based on the item type and the customer's account history (first-time claimant, no prior hygiene disputes), ShopNest may issue a one-time goodwill resolution without physical evidence. This is not a precedent-setting exception and should be logged as a goodwill case, not as a confirmed defect.
+
+8.3 Customer Claims Allergic Reaction to a Hygiene Product
+Resolution: Direct the customer to file a dispute under Section 5.1 (adverse reaction). Medical documentation from a licensed healthcare provider is required. Immediately escalate to the Product Safety team regardless of documentation status — allergic reactions from cosmetic or personal care products may indicate a broader safety issue requiring investigation. Issue a full refund once the claim is acknowledged by the Product Safety team, without waiting for full investigation (customer safety first). Inform the customer that the batch will be investigated.
+
+8.4 Customer Received a Sealed Hygiene Item But the Inner Product Is Expired
+Resolution: An expired product delivered within its outer sealed packaging constitutes a product defect (the product was not fit for purpose — it was expired at delivery). Customer may return the sealed item under standard return terms, or file a quality dispute for a refund without return. Photo of the expiry date is required. The batch is flagged for investigation.
+
+8.5 Customer Claims a "Bundle" Was Opened But Only Outer Packaging Was Removed
+Resolution: For hygiene item bundles (e.g., a multi-pack of razors or toothbrush kits), "opened" means the factory-sealed inner packaging of individual items has been broken. If only the outer bundle carton has been removed and all individual item seals remain intact, the items are still considered "sealed" and may be returned. Request a photo showing the individual item seals intact to verify.
+
+8.6 Customer Disputes the "Opened" Classification by ShopNest After Return Rejection
+Resolution: If a customer believes their return was wrongly rejected as "opened" when the item was actually sealed, they may appeal through the ShopNest Resolution Center (resolution.shopnest.com). The Resolution Center may request the item to be shipped to ShopNest for inspection if the value exceeds ₹1,000 / $30. If inspection confirms the item was sealed, a full return/refund is processed. If inspection confirms the item was opened, the item is returned to the customer and the appeal is closed.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 9: INTERACTION WITH OTHER POLICIES
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+9.1 Hygiene Items and Final Sale
+A hygiene item marked as Final Sale that is also opened has two independent restrictions preventing return:
+  (a) It is opened — hygiene return restriction (POL-011)
+  (b) It is Final Sale — Final Sale no-return rule (POL-010)
+Both restrictions independently prohibit return. The only applicable exceptions are those in POL-010 Section 3 (damage, wrong item, counterfeit, safety defect), which override BOTH restrictions simultaneously when confirmed.
+
+9.2 Hygiene Items and EU Right of Withdrawal
+As noted in POL-008, the EU right of withdrawal explicitly excludes sealed goods not suitable for return due to health protection or hygiene reasons, once unsealed after delivery (Article 16(e)). This means EU customers also cannot return opened hygiene items under the withdrawal right. The POL-011 restriction and EU law are in alignment on this point — there is NO conflict.
+
+9.3 Hygiene Items and Perishables Overlap
+Some hygiene items are also perishable (e.g., topical medications with short shelf life, certain baby care products). When an item falls into both categories:
+  - The 24-hour reporting window for perishables (POL-009) applies for quality disputes
+  - The no-return rule for opened hygiene items (POL-011) applies for buyer's remorse returns
+  - The dispute/defect process from POL-011 Section 5 applies for defect claims
+
+9.4 Hygiene Items Purchased With a Coupon
+If a hygiene item was purchased using a coupon and subsequently returned under a valid defect exception, the refund is the actual amount paid (post-coupon price), per POL-004 Section 4.1. The coupon is not restored on the return.
+
+END OF EXPANDED SECTION — POL-011 v2.2

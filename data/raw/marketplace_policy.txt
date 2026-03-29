@@ -1,0 +1,202 @@
+DOCUMENT TITLE: Marketplace Seller Return & Refund Policy
+DOCUMENT ID: POL-006
+VERSION: 2.5
+EFFECTIVE DATE: January 1, 2024
+LAST UPDATED: March 20, 2024
+ISSUING DEPARTMENT: Marketplace Operations & Seller Trust
+APPLIES TO: All orders fulfilled by third-party marketplace sellers on ShopNest
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 1: FIRST-PARTY VS. MARKETPLACE — KEY DISTINCTION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1.1 How to Identify Marketplace Orders
+At checkout and on the order confirmation, marketplace orders are identified by the label "Sold by [Seller Name], Fulfilled by [Seller Name / ShopNest Logistics]." First-party ShopNest orders display "Sold by ShopNest."
+
+1.2 Fulfillment Types for Marketplace Orders
+Marketplace sellers on ShopNest operate under two fulfillment models:
+  (a) Seller-Fulfilled (SF): The seller stores, packs, and ships the item directly. Shipping timelines, packaging quality, and post-sale support depend heavily on individual seller performance.
+  (b) ShopNest-Fulfilled (SNF): The seller's inventory is stored at ShopNest fulfillment centers and shipped by ShopNest logistics. Shipping quality and timelines match first-party orders. However, return and refund handling is still governed by the seller's policy (not ShopNest's standard POL-001), with ShopNest acting as intermediary.
+
+1.3 Policy Precedence
+For marketplace orders:
+  - The SELLER'S individual return and refund policy governs the transaction, UNLESS the seller's policy falls below ShopNest's Marketplace Minimum Standards (Section 2)
+  - In cases of conflict between seller policy and ShopNest Minimum Standards, the Minimum Standards prevail
+  - In cases of conflict between seller policy and regional law (EU Consumer Rights Directive, India Consumer Protection Act), regional law prevails over seller policy
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 2: MARKETPLACE MINIMUM STANDARDS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+All marketplace sellers on ShopNest must comply with the following minimum standards regardless of their individual policies:
+
+2.1 Minimum Return Window
+All marketplace sellers must accept returns of undamaged, unused items for at least 7 days after delivery. Sellers may offer longer windows at their discretion.
+
+IMPORTANT CONFLICT POINT: ShopNest's first-party return window is 30 days (POL-001). Marketplace sellers may offer as few as 7 days. Customers who see "30-day returns" in general platform messaging must be informed that marketplace orders are subject to the individual seller's policy, which may be shorter. Support agents must check the seller's specific policy before quoting a return window to a customer.
+
+2.2 Mandatory Acceptance of Returns For
+Regardless of any seller policy, all marketplace sellers MUST accept returns when:
+  - The item is materially different from the listing description
+  - The item arrived damaged due to transit or seller packaging failure
+  - The wrong item was delivered
+  - The item is counterfeit
+
+2.3 Seller Response Time Standards
+  - Sellers must respond to customer return requests within 48 hours
+  - Sellers must respond to dispute filings via ShopNest Marketplace Portal within 72 hours
+  - Sellers who miss these response windows allow ShopNest to intervene and resolve at the seller's expense
+
+2.4 Prohibited Seller Practices
+Sellers are prohibited from:
+  - Requiring customers to ship items internationally at their own expense for returns (unless the seller discloses international-only inventory at listing time)
+  - Refusing returns on the basis of packaging alone if the item itself is undamaged
+  - Instructing customers to file returns outside the ShopNest platform
+  - Offering refunds contingent on customers removing negative reviews
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 3: RETURN PROCESS FOR MARKETPLACE ORDERS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+3.1 Customer-Initiated Return Request
+  (a) Customer initiates return through ShopNest app/website under "My Orders"
+  (b) Request is routed to the seller automatically
+  (c) Seller reviews and either approves or disputes the return within 48 hours
+  (d) If approved: seller provides return shipping instructions (some sellers issue prepaid labels; others require customer to ship at their own expense)
+  (e) Customer ships item per seller's instructions
+  (f) Seller receives and inspects the item
+  (g) Refund issued within 5 business days of seller confirming receipt
+
+3.2 Return Shipping Costs — Marketplace Orders
+  - For returns due to seller error (wrong item, damage, counterfeit): seller bears return shipping cost and must provide a prepaid label
+  - For buyer's remorse returns (change of mind, size issue): customer bears return shipping cost unless the seller's policy states otherwise
+  - ShopNest does NOT cover return shipping costs for marketplace orders unless the dispute is escalated and ShopNest intervenes
+
+3.3 ShopNest-Fulfilled Marketplace Orders (SNF) — Special Process
+For SNF orders, returns are physically processed at ShopNest fulfillment centers:
+  - Customer initiates return through standard portal; ShopNest logistics handles the pickup/dropoff
+  - The item is inspected at the fulfillment center within 2 business days
+  - Inspection results are shared with the seller
+  - Refund is issued by ShopNest from the seller's escrow once the seller approves, OR automatically after 5 business days if the seller does not respond
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 4: SHOPNEST INTERVENTION — MARKETPLACE DISPUTES
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+4.1 When ShopNest Intervenes
+ShopNest will intervene in marketplace disputes when:
+  - The seller fails to respond within 72 hours to a dispute
+  - The seller's proposed resolution is not in compliance with Marketplace Minimum Standards (Section 2)
+  - The dispute involves a counterfeit claim
+  - The dispute involves a safety-related issue (hazardous item, contaminated food product)
+  - The customer escalates the dispute to the ShopNest Marketplace Resolution Center
+
+4.2 ShopNest Resolution Authority
+When ShopNest intervenes, it may:
+  - Issue a refund to the customer from the seller's escrow held by ShopNest
+  - Arrange pickup of the item at ShopNest's expense (charged back to seller)
+  - Suspend the seller's account pending investigation
+
+4.3 ShopNest Guarantee for Marketplace Orders
+ShopNest guarantees that every customer will receive either the item they ordered (in satisfactory condition) or a full refund, even for marketplace orders, within 20 business days of a valid dispute being filed. This guarantee is funded by seller escrow and ShopNest's Marketplace Protection Fund.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 5: PERISHABLES — MARKETPLACE SELLER POLICY
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+5.1 Marketplace Sellers Selling Perishables
+Marketplace sellers selling perishable goods (food, beverages, fresh items) must:
+  - Clearly mark items as perishable in the product listing
+  - Use appropriate packaging (insulated, temperature-controlled where applicable)
+  - Honor 24-hour dispute reporting window for quality issues
+
+5.2 Customer Rights for Marketplace Perishables
+Customers receiving damaged or spoiled perishables from marketplace sellers have the same 24-hour reporting deadline as first-party perishable orders. However, the resolution is handled through the seller first, with ShopNest intervention available per Section 4.
+
+5.3 Conflict: Seller No-Return Policy vs. Perishable Damage
+Some marketplace sellers list perishables with a "no returns accepted" policy. This policy is VALID for perishables in good condition (consistent with industry norms). However, "no returns" does NOT override the mandatory acceptance of returns under Section 2.2 for damaged, wrong, or spoiled items. A seller cannot use a "no returns" policy to reject a claim for a visibly spoiled or incorrect perishable delivery.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 6: SELLER RATING AND PERFORMANCE IMPACT
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+6.1 Dispute Impact on Seller Rating
+Every unresolved or escalated dispute negatively impacts the seller's performance rating on ShopNest. High dispute rates result in:
+  - Reduced product visibility in search results
+  - Ineligibility for ShopNest's "Verified Seller" badge
+  - Increased escrow hold percentage (ShopNest holds more of the seller's revenue as protection)
+  - Possible suspension or removal from the marketplace
+
+6.2 Seller Ratings Are Public
+Seller dispute rates, return rates, and response times are published on each seller's profile page and are visible to customers before purchase.
+
+END OF DOCUMENT — POL-006 v2.5
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 7: MARKETPLACE SELLER ONBOARDING AND OBLIGATIONS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+7.1 Seller Registration Requirements
+All sellers on ShopNest's marketplace must complete registration including: valid business registration documents, GST/VAT/tax ID number, verified bank account for payments, and acceptance of ShopNest's Seller Agreement. ShopNest conducts background verification on all sellers before activation.
+
+7.2 Seller Categories and Trust Levels
+ShopNest classifies sellers into three trust tiers:
+  - Tier 1 (Verified Seller): 500+ orders, dispute rate <1%, 4.5+ rating. Full marketplace access, reduced escrow hold (5%).
+  - Tier 2 (Standard Seller): 50–499 orders or new seller with verified documents. Standard marketplace access, 15% escrow hold.
+  - Tier 3 (Probationary Seller): New sellers or sellers under performance improvement plans. Restricted categories, 30% escrow hold, enhanced monitoring.
+
+7.3 Escrow Payment Schedule
+ShopNest holds seller payments in escrow and releases funds on the following schedule:
+  - Payment is released 7 days after confirmed delivery to the customer
+  - For sellers with active disputes: payment is held until disputes are resolved
+  - For Tier 1 sellers with dispute rate below 0.5%: accelerated 3-day release available upon application
+
+7.4 Seller Obligations for Customer Communications
+Sellers must NOT:
+  - Contact customers outside the ShopNest messaging platform
+  - Request payment through channels other than ShopNest checkout
+  - Offer to resolve disputes "offline" to avoid platform involvement
+  - Threaten or intimidate customers who leave negative reviews
+  - Solicit positive reviews in exchange for refunds, gifts, or discounts
+
+7.5 Product Listing Standards
+Sellers must ensure all product listings are accurate, complete, and compliant with ShopNest's listing guidelines. Listings must include: accurate item category, correct weight and dimensions, shelf life for perishables, material composition for apparel and cosmetics, country of origin, and applicable safety certifications.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 8: CROSS-BORDER MARKETPLACE ORDERS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+8.1 International Sellers
+ShopNest allows international sellers to list products for sale in India, the US, and EU markets. International sellers must comply with the import regulations of the destination country. ShopNest is not responsible for customs duties, import taxes, or regulatory non-compliance by international sellers.
+
+8.2 Return Shipping for Cross-Border Orders
+For international seller orders where a return is necessary:
+  - International return shipping is prohibitively expensive for most consumer goods
+  - ShopNest's policy: for cross-border returns where shipping cost exceeds 30% of item value, ShopNest will issue a full refund without requiring the item to be returned, and the item may be disposed of or kept by the customer at ShopNest's instruction
+  - This applies only when the return is due to seller error (wrong item, damage, counterfeit)
+
+8.3 Currency and Refund Processing
+Refunds for cross-border orders are processed in the original payment currency. Currency conversion fees charged by the customer's bank at time of original payment are not refundable by ShopNest.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 9: CONFLICT SCENARIOS — POLICY PRECEDENCE TABLE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+The following table summarizes how conflicting policies are resolved for marketplace orders:
+
+Scenario: EU customer, marketplace seller says "7-day return window," ShopNest standard says 30 days
+Resolution: 30-day ShopNest standard applies (more favorable to customer)
+
+Scenario: US-CA customer, marketplace seller says "no returns," item is standard apparel
+Resolution: California 45-day window applies; seller must accept return (POL-007 Section 2.1 + Marketplace Minimum Standards)
+
+Scenario: Marketplace seller lists perishables with "no returns," item arrives spoiled
+Resolution: "No returns" does not apply to damaged/spoiled perishables — customer has dispute rights per POL-005 and POL-009
+
+Scenario: Marketplace seller disputes customer's damage claim, refuses to respond within 72 hours
+Resolution: ShopNest intervenes and resolves at seller's expense per POL-006 Section 4.1
+
+Scenario: EU marketplace seller, Final Sale item, customer exercises right of withdrawal for standard apparel
+Resolution: EU right of withdrawal may apply; escalate to Legal & Compliance per POL-010 Section 4.1
+
+END OF EXPANDED SECTION — POL-006 v2.5

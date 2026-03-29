@@ -1,0 +1,222 @@
+DOCUMENT TITLE: Perishable Goods Policy
+DOCUMENT ID: POL-009
+VERSION: 3.0
+EFFECTIVE DATE: January 1, 2024
+LAST UPDATED: February 5, 2024
+ISSUING DEPARTMENT: Grocery & Fresh Logistics / Customer Experience
+APPLIES TO: All perishable product categories sold on ShopNest
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 1: DEFINITION OF PERISHABLE GOODS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1.1 What Is a Perishable Good
+For the purposes of this policy, a "perishable good" is any product with a shelf life of 90 days or fewer under normal storage conditions, or any product that requires refrigeration or temperature-controlled storage at any stage of delivery. This includes but is not limited to:
+
+  - Fresh fruits and vegetables
+  - Meat, poultry, and seafood
+  - Dairy products (milk, cheese, butter, yogurt, paneer, etc.)
+  - Eggs
+  - Bakery products (breads, cakes, pastries) with shelf life under 7 days
+  - Packaged snacks with shelf life under 30 days
+  - Chocolates and confectionery items that are temperature-sensitive
+  - Fresh juices and beverages
+  - Prepared meals and meal kits
+  - Flowers and plants with expected viability under 7 days
+  - Ice cream and frozen goods
+  - Baby food (opened containers)
+  - Pet food in opened containers
+
+1.2 Borderline Cases
+Products with a shelf life of 31–90 days are categorized as "semi-perishable" and are treated as perishables under this policy. Products with a shelf life above 90 days are treated as standard goods and governed by POL-001, not this policy.
+
+1.3 How Perishables Are Labeled on ShopNest
+All perishable products on ShopNest carry the "Perishable" category tag visible on the product listing page. At checkout, if a cart contains perishable items, the customer is shown a notification: "Your order contains perishable items. Review our Perishable Goods Policy for delivery and dispute terms."
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 2: NO-RETURN RULE FOR PERISHABLES
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+2.1 General No-Return Rule
+Perishable items CANNOT be returned under any circumstances for reasons of buyer's remorse, change of mind, or preferences (e.g., "I didn't like the taste," "I bought too much," "my diet changed"). This rule applies regardless of how much of the item remains unconsumed.
+
+Rationale: Accepting returns of perishable goods creates health and safety risks (potential contamination of returned goods in transit), is operationally impractical (returned food cannot be restocked), and is contrary to industry standards and applicable food safety regulations.
+
+2.2 This Rule Cannot Be Overridden by:
+  - A support agent promise made in error
+  - A competitor's more lenient policy
+  - The customer's preference or expectation
+  - The customer citing the standard 30-day return window (POL-001 Section 5.1 explicitly excludes perishables)
+
+2.3 What IS Covered — Damage and Quality Disputes
+The no-return rule applies to buyer's remorse returns only. The following situations ARE covered by ShopNest and allow for a refund or replacement WITHOUT requiring a physical return:
+
+  Covered situation 1: Item arrived damaged, spoiled, melted, or otherwise not in the condition advertised, due to packaging failure or transit delay.
+  Covered situation 2: Wrong perishable item was delivered (different product, brand, or variant than ordered).
+  Covered situation 3: Perishable item had an incorrect "best before" or expiry date (expired item shipped).
+  Covered situation 4: Item arrived late (beyond the outer delivery window) and the quality was compromised as a result.
+  Covered situation 5: Perishable item packaging was visibly damaged, compromising food safety, even if the item itself appears otherwise intact.
+
+2.4 Situations NOT Covered
+  - Customer did not refrigerate the item promptly after delivery
+  - Customer did not consume the item before its "best before" date
+  - Customer's subjective dissatisfaction with taste, freshness level within normal range, or recipe outcome
+  - Customer opened all units and then decided they don't want the product
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 3: REPORTING A PERISHABLE DISPUTE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+3.1 Mandatory 24-Hour Reporting Window
+Perishable item disputes MUST be reported within 24 hours of the confirmed delivery time (as recorded by the carrier). This is a HARD DEADLINE. Claims submitted after 24 hours will be declined unless the customer can provide compelling evidence that the issue was not discoverable within 24 hours (e.g., the item was sealed and contamination was discovered only upon use, with evidence of contamination).
+
+Rationale for 24-hour window: The rapid deterioration of perishable goods makes it impossible to verify quality claims beyond 24 hours after delivery. ShopNest cannot distinguish between quality issues present at delivery and subsequent handling issues after 24 hours.
+
+3.2 How to Report
+  (a) Go to ShopNest app or website → "My Orders"
+  (b) Select the perishable order
+  (c) Click "Report a Problem" → "Perishable Quality Issue"
+  (d) Upload required evidence (see Section 3.3)
+  (e) Submit
+
+Support agents may register a perishable dispute claim on behalf of a customer via phone/chat, but the customer must still upload photographic evidence through the portal within 24 hours of delivery.
+
+3.3 Required Evidence for Perishable Disputes
+  (a) Clear photo of the item showing the quality issue (melting, mold, incorrect item, damaged packaging)
+  (b) Photo of the "best before" or expiry date visible on the packaging
+  (c) Photo of the outer delivery packaging showing the ShopNest shipping label (to confirm the package is the ShopNest delivery)
+  (d) For temperature-sensitive items: photo of the ice packs or insulation in the box (if still available)
+
+3.4 Evidence Submission — Exceptions
+If the customer claims the packaging was discarded before photos could be taken, ShopNest may:
+  - Accept the claim without packaging evidence for first-time claimants, as a goodwill exception (once per account per 12-month period)
+  - Require packaging evidence for subsequent claims
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 4: RESOLUTION FOR VALID PERISHABLE DISPUTES
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+4.1 Approved Resolution Options
+For valid perishable disputes (confirmed within 24 hours with adequate evidence):
+
+  Option A — Full Refund: Customer receives a full refund of the purchase price of the disputed perishable item, processed to the original payment method within 3–5 business days. Customer DOES NOT need to return the item.
+
+  Option B — Replacement: A replacement of the same item is dispatched within the next available delivery window for the customer's area. Replacement is subject to stock availability. Customer DOES NOT need to return the spoiled item.
+
+  Option C — ShopNest Wallet Credit: Full refund value credited to ShopNest Wallet within 1 business day (faster than payment method refund). Customer may prefer this for immediate use.
+
+4.2 Customer's Choice of Resolution
+For valid disputes, the customer chooses among Options A, B, or C. ShopNest does not override this choice. If a replacement is chosen but the item is out of stock, ShopNest defaults to Option A (full refund) with customer notification.
+
+4.3 No Physical Return Required
+As a strict rule: ShopNest does NOT require customers to physically return spoiled, melted, or damaged perishable items. Requiring return of spoiled food is operationally impractical, creates health and safety risks, and is contrary to ShopNest's customer-first principles.
+
+4.4 Partial Disputes (Multiple Perishable Items in One Order)
+If an order contains multiple perishable items and only some are affected:
+  - Refund/replacement applies only to the affected items
+  - Unaffected items are not refunded
+  - Evidence must separately document each affected item
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 5: LATE DELIVERY OF PERISHABLES
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+5.1 Definition of Late Delivery for Perishables
+As with standard items (POL-003 Section 2.1), a perishable delivery is "late" when the actual delivery date exceeds the outer bound of the estimated delivery window by at least one business day.
+
+5.2 Late Delivery + Quality Damage — Combined Claim
+When a customer reports BOTH late delivery AND quality damage to a perishable:
+  - This is treated as a single dispute under Section 2.3 (Covered Situation 4)
+  - The customer is entitled to a full refund or replacement
+  - The customer does NOT need to separately prove causation (i.e., does not need to prove the lateness caused the damage — ShopNest assumes the link)
+  - Photo evidence of the quality issue is still required within 24 hours of actual delivery
+
+5.3 Late Delivery Without Quality Damage
+If a perishable item arrives late but is in acceptable quality:
+  - The customer may claim late delivery compensation per POL-003 Section 2.3 (delivery fee credit)
+  - The customer is NOT entitled to a full refund solely for lateness if the item is usable
+  - If the customer subsequently discovers quality issues within the 24-hour window, they may re-file under Section 5.2
+
+5.4 Perishable Items and Same-Day Delivery
+Perishable items shipped via same-day delivery are packed for same-day temperature integrity only. If a same-day delivery is delayed to the following day due to carrier failure, ShopNest automatically triggers the late delivery quality review and will proactively contact the customer.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 6: MARKETPLACE SELLER PERISHABLES
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+6.1 Marketplace Sellers — Perishable Responsibilities
+Marketplace sellers listing perishable items on ShopNest must:
+  (a) Use appropriate packaging that maintains safe temperatures for at least the outer bound of the standard delivery window in the customer's region
+  (b) Clearly label perishable products
+  (c) Ship items with sufficient shelf life remaining (minimum of 3 days shelf life remaining upon expected delivery)
+  (d) Honor the 24-hour reporting window for quality disputes
+
+6.2 Marketplace Perishable Dispute Resolution
+Marketplace perishable disputes follow the same escalation path as other marketplace disputes (POL-006 Section 4). The 24-hour reporting window remains mandatory even for marketplace orders.
+
+6.3 Seller's "No Return" Policy on Perishables
+A marketplace seller's "no return" policy is valid and consistent with ShopNest rules for perishables ordered in good condition. However, it does NOT prevent customers from filing quality disputes for damaged, wrong, or spoiled items (per POL-006 Section 5.3).
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 7: SPECIAL PROVISIONS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+7.1 Customer Demands to Keep Perishable Item AND Get Refund
+A customer claiming a perishable quality dispute who also explicitly states they wish to keep the item and receive a full refund is AUTOMATICALLY ELIGIBLE for this under Section 4.3 (no physical return required for perishables). Support agents do not need to separately approve "keep and refund" for perishables — it is the default resolution path.
+
+7.2 Customer Claiming Perishable Was Mislabeled as Non-Perishable
+If a customer believes an item was shipped as standard (non-perishable) when it should have been shipped as perishable (e.g., temperature-sensitive chocolate shipped without insulation in summer), this constitutes a listing/fulfillment error and is treated as a quality dispute under Section 2.3.
+
+7.3 Food Safety Concerns
+If a customer reports a food safety concern (suspected contamination, foreign objects in food, allergic reaction), ShopNest escalates immediately to the Food Safety Response team. A full refund is issued immediately (within 1 business day), and the batch is flagged for investigation. Food safety reports are treated with the highest priority and bypass standard investigation timelines.
+
+END OF DOCUMENT — POL-009 v3.0
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 8: EDGE CASES AND TRICKY SCENARIOS — PERISHABLES
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+8.1 Customer Wants to Keep the Spoiled Item AND Get a Full Refund
+This is the default resolution path for perishables. Per Section 4.3, ShopNest does NOT require return of perishable items. A customer who says "I want a refund and I want to keep what's left" is automatically entitled to this outcome if the dispute is valid (reported within 24 hours with evidence). Agents and AI systems should not treat this as a special request requiring additional approval — it is the standard resolution.
+
+8.2 Customer Reports Late Delivery + Melted/Spoiled Perishable
+Per Section 5.2, this is treated as a single combined claim. The customer does not need to separately prove that the late delivery caused the quality damage. ShopNest assumes responsibility for delivery quality. The customer gets a full refund or replacement, keeps the item, and does not need to prove causation. Photo evidence of the quality issue is still required within 24 hours of actual delivery.
+
+8.3 Perishable Item Arrives "Mostly Fine" But Not Perfect
+If a customer reports a perishable issue but the item is largely usable (e.g., "some of the strawberries are mushy but most are fine"), a partial refund may be offered for the proportion that is unfit. ShopNest does not require the customer to count individual items; an estimate based on the photo evidence is acceptable. Typical partial refund range: 25–75% of item price based on extent of quality issue documented in photos.
+
+8.4 Customer Did Not Report Within 24 Hours — Claims They Were Traveling
+The 24-hour deadline is a hard deadline under Section 3.1. However, in exceptional circumstances where the customer can demonstrate they were unreachable (hospitalization, documented travel to a remote location without mobile access), a Supervisor may extend the deadline on a one-time basis at their sole discretion. This exception applies only once per customer account. Agents cannot unilaterally extend the deadline; it requires Supervisor authorization.
+
+8.5 Perishable Item From Marketplace Seller — Late Delivery
+For marketplace seller perishable orders where the delivery is late AND the item is damaged:
+  - The 24-hour reporting window applies from actual delivery (not estimated delivery)
+  - The customer files the dispute through the ShopNest Dispute Portal (same as first-party)
+  - The marketplace seller has 48 hours to respond (per POL-006 Section 2.3)
+  - If the seller does not respond within 48 hours, ShopNest intervenes and issues a refund from seller escrow
+  - The customer does not bear the cost of the seller's non-response
+
+8.6 Perishable Item With a Long Shelf Life Listed Incorrectly as Perishable
+If a customer purchases an item listed in the "perishable" category but the item's actual shelf life exceeds 90 days (e.g., packaged dry goods incorrectly categorized), the item may be eligible for standard returns under POL-001 rather than the more restrictive perishable no-return rule. Agents should verify the item's actual shelf life via the product listing before applying perishable restrictions. Incorrect categorization that disadvantages the customer should be escalated to the Listing Quality team.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 9: INTERACTION WITH OTHER POLICIES — PERISHABLES
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+9.1 Perishables and Final Sale
+A perishable item cannot also be designated as Final Sale, because the Final Sale designation applies to clearance/overstock goods, which are inherently non-perishable in nature. If a seller attempts to apply Final Sale to a perishable item, the designation is rejected during listing review. Any customer encountering a "Final Sale perishable" label should report it as a listing error.
+
+9.2 Perishables and EU Right of Withdrawal
+As stated in POL-008, perishables are explicitly excluded from the EU 14-day right of withdrawal under Article 16(d) of EU Directive 2011/83/EU ("goods which are liable to deteriorate or expire rapidly"). This means EU customers have the same no-return rule for perishables as all other customers. The EU right of withdrawal does NOT extend to perishables. However, EU customers retain their quality dispute rights under the EU Sale of Goods Directive if the item was defective at the time of delivery.
+
+9.3 Perishables and COD Payment
+For perishable orders placed with Cash on Delivery (COD) payment:
+  - If a quality dispute is approved, the refund cannot be returned to "original payment method" (because no payment was collected until delivery)
+  - Refund is issued as ShopNest Wallet credit within 2 business days, OR
+  - Via bank transfer (NEFT/IMPS) within 7 business days if the customer provides bank details
+  - This matches the standard COD refund process in POL-001 Section 4.1
+
+9.4 Perishables Purchased With Promotional Discount
+If a perishable item was purchased at a discounted price (sale, coupon), the refund on a valid quality dispute is for the amount actually paid (post-discount). ShopNest does not refund the pre-discount price. Cashback earned on perishable orders is reversed if the order is refunded (per POL-004 Section 4.3).
+
+END OF EXPANDED SECTION — POL-009 v3.0

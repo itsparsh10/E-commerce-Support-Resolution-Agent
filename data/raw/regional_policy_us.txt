@@ -1,0 +1,164 @@
+DOCUMENT TITLE: Regional Policy Addendum — United States
+DOCUMENT ID: POL-007
+VERSION: 2.0
+EFFECTIVE DATE: January 1, 2024
+LAST UPDATED: March 10, 2024
+ISSUING DEPARTMENT: Legal & Compliance — North America
+APPLIES TO: All ShopNest orders shipped to US addresses
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 1: GOVERNING LAW AND CONFLICT RESOLUTION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1.1 Applicable Law
+ShopNest's US operations are subject to applicable federal laws including the Federal Trade Commission Act, the Consumer Product Safety Act, and relevant FTC regulations. State law applies in addition to federal law, with state law prevailing where it provides greater consumer protections.
+
+1.2 Conflict Between This Addendum and Main Policies
+Where this Regional Policy Addendum (POL-007) conflicts with ShopNest's main policies (POL-001 through POL-006), the provision more favorable to the customer applies, unless compliance with both is legally impossible.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 2: CALIFORNIA — EXTENDED RETURN RIGHTS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+2.1 California Return Extension
+Customers with shipping addresses in California are entitled to a return window of 45 calendar days from the date of delivery. This replaces the standard 30-day window for California customers and is mandated by California Civil Code Section 1723.
+
+This 45-day extension applies to:
+  - All item categories eligible for standard returns under POL-001
+  - First-party ShopNest orders
+  - ShopNest-Fulfilled (SNF) marketplace orders where ShopNest acts as the merchant of record
+
+This 45-day extension does NOT apply to:
+  - Items in the non-returnable categories (POL-001 Section 5.1), which remain non-returnable
+  - Marketplace seller-fulfilled orders where the seller is the merchant of record (seller's own policy applies, but must not fall below California minimums)
+  - Digital goods, which follow POL-002 Section 7
+
+2.2 California Cooling-Off Period — Door-to-Door Sales
+The California Cooling-Off Period (3-day right of cancellation for door-to-door sales above $25) does not apply to ShopNest's online e-commerce platform, which is not a door-to-door selling context. ShopNest's standard cancellation policy (POL-002) governs.
+
+2.3 California Proposition 65 — Chemical Disclosure
+Products shipped to California addresses that contain chemicals listed under California Proposition 65 must carry the required Prop 65 warning. ShopNest's listings include Prop 65 warnings where applicable. Customers who receive a Prop 65-labeled item and wish to return it for this reason may do so under the standard return policy; Prop 65 labeling alone does not constitute a product defect.
+
+2.4 California Electronic Waste — e-Waste Fee
+Orders containing qualifying electronic products shipped to California addresses are subject to the California Electronic Waste Recycling Fee (e-Waste fee), collected at checkout per current California Department of Resources Recycling and Recovery (CalRecycle) rates. The e-Waste fee is:
+  - Non-refundable, even if the item is returned
+  - Collected and remitted to CalRecycle by ShopNest on behalf of the customer
+  - Disclosed on the order confirmation and detailed receipt
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 3: OTHER STATE-SPECIFIC RULES
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+3.1 New York
+New York's General Business Law requires that any advertised return policy must be conspicuously displayed at the point of sale. ShopNest displays its return policy at checkout and on all order confirmation emails, in compliance with this requirement. No additional return window extension applies for New York customers.
+
+3.2 Texas
+Texas has no state-mandated return period for online retailers. ShopNest's standard 30-day return policy applies.
+
+3.3 Florida
+Florida Statutes do not require a specific return period for online retailers. ShopNest's standard 30-day return policy applies.
+
+3.4 Illinois — Biometric Data
+If ShopNest uses any biometric data collection for Illinois customers (facial recognition, fingerprint authentication), such use is subject to the Illinois Biometric Information Privacy Act (BIPA). ShopNest's current authentication features for Illinois users do not collect biometric identifiers.
+
+3.5 State Sales Tax on Refunds
+When a refunded item's original purchase included state sales tax, the refund amount includes the sales tax paid. Sales tax refunds are processed automatically. In states where the sales tax rate has changed between purchase and refund, the refund reflects the tax rate applied at time of original purchase.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 4: US CONSUMER RIGHTS — CHARGEBACKS AND DISPUTES
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+4.1 Credit Card Chargebacks
+US customers have the right to initiate chargebacks through their card issuer under the Fair Credit Billing Act (FCBA) for qualifying disputes. ShopNest prefers that customers use its internal dispute resolution process before filing a chargeback. However, ShopNest does not penalize customers for exercising their FCBA rights.
+
+4.2 Chargeback and Internal Dispute Interaction
+If a customer initiates both a ShopNest dispute and a credit card chargeback for the same transaction:
+  - ShopNest will pause internal resolution and cooperate with the card issuer's chargeback process
+  - ShopNest will not issue a separate refund while a chargeback is pending (to prevent double refund)
+  - If the chargeback is resolved in the customer's favor: ShopNest case is closed
+  - If the chargeback is denied: ShopNest internal dispute may be re-opened upon customer request
+
+4.3 Unauthorized Transaction Disputes
+US customers who believe they did not authorize a charge on their ShopNest account should:
+  (a) Report the unauthorized charge to ShopNest immediately at fraud@shopnest.com
+  (b) Change their ShopNest password and enable two-factor authentication
+  (c) Notify their card issuer simultaneously
+  ShopNest will investigate and refund confirmed unauthorized charges within 5 business days, pending fraud investigation per POL-012.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 5: US SHIPPING — REGULATORY RESTRICTIONS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+5.1 Alcohol Shipping
+Alcohol may only be shipped to states where ShopNest holds the required retailer permits. Currently, ShopNest ships alcohol to: California, New York, Florida, Texas, Illinois, Washington (state), Oregon, Colorado, and Arizona. Shipping to other states is unavailable due to regulatory restrictions. Customers attempting to order alcohol for delivery to non-permitted states will receive an error at checkout.
+
+5.2 Prescription and Regulated Items
+Prescription medications, certain supplements, and other regulated items may face state-by-state shipping restrictions. ShopNest's checkout system automatically enforces state-level restrictions.
+
+5.3 USPS / FedEx / UPS Carrier Rules
+ShopNest uses multiple carrier partners. For delivery to rural US locations (determined by carrier designation), standard delivery timelines may extend by 2–3 business days. Remote delivery surcharges may apply and are disclosed at checkout.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 6: SUPPORT AGENT GUIDELINES — US ORDERS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+6.1 Do Not Make Verbal Policy Commitments
+As required by FTC regulations, support agents servicing US customers must not make verbal or chat commitments to promotional terms, return terms, or refund terms beyond what is documented in current ShopNest policy. All promises made to customers must be documented in the customer's support ticket record.
+
+6.2 Refund Quote Accuracy
+When quoting refund timelines to US customers, agents must use the timelines specified in POL-001 Section 4.1. Do not quote shorter timelines as a way of managing customer expectations. If actual processing is faster, that is a positive outcome; promising faster timelines that may not be met creates legal and reputational risk.
+
+6.3 Accessibility Requirements
+ShopNest's US operations comply with the Americans with Disabilities Act (ADA) for digital accessibility. Customers with accessibility needs who require support via alternate channels (TTY, relay service) should be accommodated.
+
+END OF DOCUMENT — POL-007 v2.0
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 7: PRODUCT LIABILITY AND WARRANTY — US
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+7.1 Implied Warranty of Merchantability
+Under the Uniform Commercial Code (UCC), goods sold by ShopNest in the US carry an implied warranty of merchantability — the product must be fit for the ordinary purpose for which it is used. This implied warranty cannot be disclaimed by ShopNest for consumer goods. If a product fails this standard, the customer is entitled to a remedy (repair, replacement, or refund) regardless of whether the item is within the standard return window.
+
+7.2 Magnuson-Moss Warranty Act
+For US customers, the Magnuson-Moss Warranty Act governs written warranties on consumer products. ShopNest honors all manufacturer written warranties. Additionally, ShopNest's satisfaction guarantee (where offered) constitutes a written warranty and must be honored as described in its terms.
+
+7.3 Product Recalls
+If a product sold by ShopNest is subject to a US Consumer Product Safety Commission (CPSC) recall, ShopNest will:
+  (a) Proactively notify all customers who purchased the recalled item via email
+  (b) Provide a full refund without requiring return (if the recall deems the item unsafe for shipment)
+  (c) Coordinate with the CPSC on remedy options (repair, replacement, refund) per the recall notice
+
+7.4 State Lemon Laws
+US state "lemon laws" apply primarily to motor vehicles and typically do not extend to general e-commerce goods. However, some states have extended lemon law concepts to electronics (notably California). Customers in California with qualifying electronics defects may have additional rights under California's Song-Beverly Consumer Warranty Act.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 8: US MARKETPLACE SELLER SPECIFICS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+8.1 State Sales Tax Collection — Marketplace
+Under the US Supreme Court's South Dakota v. Wayfair ruling (2018), ShopNest collects sales tax on behalf of marketplace sellers in states where ShopNest has economic nexus. The applicable state sales tax is collected at checkout and remitted directly by ShopNest. Marketplace sellers are not responsible for sales tax remittance in states where ShopNest collects on their behalf.
+
+8.2 US Marketplace Seller Return Conflict
+For US marketplace orders: if a seller's individual return policy is shorter than ShopNest's 30-day standard, ShopNest's 30-day standard applies for non-excluded categories. However, for California customers, the 45-day California standard applies even if both the seller policy and ShopNest's 30-day standard are shorter. The most consumer-favorable policy always applies.
+
+Key conflict scenario: A California customer purchases from a marketplace seller whose policy says "7-day returns." The customer attempts to return on day 35. The applicable return window is 45 days (California law), not 7 days (seller policy) or 30 days (ShopNest standard). ShopNest must honor the California 45-day window. The marketplace seller is obligated to accept this return per ShopNest's Marketplace Seller Agreement, which sellers sign upon registration.
+
+8.3 US Alcohol Delivery — Expanded
+ShopNest holds alcohol delivery permits in permitted states (listed in Section 5.1). In states where alcohol delivery is permitted, the following additional rules apply:
+  - Recipient must be 21 or older and present valid government-issued photo ID at delivery
+  - Delivery agent will refuse delivery if valid ID is not presented or if the recipient appears intoxicated
+  - Alcohol cannot be left unattended (no "safe location" delivery for alcohol)
+  - Refunds for refused alcohol deliveries are processed within 5 business days
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 9: CALIFORNIA FINAL SALE AND CONSUMER RIGHTS CONFLICT
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+9.1 Final Sale Disclosure Requirements in California
+California Civil Code Section 1723 requires that a retailer's "No Returns/No Exchanges" policy be clearly posted at the point of sale. ShopNest's Final Sale disclosure process (POL-010 Section 1.3) satisfies this requirement. The California extended 45-day return window does NOT override the Final Sale designation for non-defective items where the Final Sale was clearly disclosed — the disclosure was a contractual term of sale.
+
+9.2 California Defective Final Sale Items
+Even for Final Sale items in California, a customer retains the right to remedies for defective products under the Song-Beverly Consumer Warranty Act. A Final Sale item that is non-functional due to a manufacturing defect is NOT protected from return/refund by the Final Sale designation under California law. Support agents handling California Final Sale defect claims should follow POL-010 Section 3 (exceptions) and additionally escalate to the Legal team given California's enhanced consumer protections.
+
+END OF EXPANDED SECTION — POL-007 v2.0

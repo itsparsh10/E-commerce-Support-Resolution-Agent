@@ -1,0 +1,280 @@
+DOCUMENT TITLE: Shipping, Delivery & Lost Package Policy
+DOCUMENT ID: POL-003
+VERSION: 5.0
+EFFECTIVE DATE: January 1, 2024
+LAST UPDATED: April 1, 2024
+ISSUING DEPARTMENT: Logistics & Customer Experience
+APPLIES TO: All ShopNest orders — first-party and marketplace
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 1: DELIVERY TIMEFRAMES
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1.1 Standard Delivery — India
+  - Metro cities (Tier 1): 2–4 business days from dispatch
+  - Tier 2 cities: 4–6 business days from dispatch
+  - Tier 3 cities and rural areas: 6–10 business days from dispatch
+
+1.2 Standard Delivery — United States
+  - CONUS (Contiguous US): 5–7 business days from dispatch
+  - Alaska and Hawaii: 8–12 business days from dispatch
+  - US Territories (Puerto Rico, Guam, etc.): 10–20 business days
+
+1.3 Express / Priority Delivery
+  - Express (India metro / US CONUS): 1–2 business days from dispatch
+  - Express availability is subject to carrier capacity and is not guaranteed during peak periods
+  - Express is not available for all item categories or delivery locations
+
+1.4 Same-Day Delivery
+  - Available in select cities/zip codes only (displayed at checkout based on delivery address)
+  - Orders must be placed before the same-day cutoff time (typically 11 AM or 1 PM local time, displayed at checkout)
+  - Same-day delivery is not available for items weighing more than 20 kg or exceeding standard dimensional limits
+  - Availability may be suspended during adverse weather, peak demand, or carrier disruptions
+
+1.5 Delivery Timeframe Disclaimers
+All delivery timeframes are estimates from the dispatch date, not the order placement date. Business days exclude weekends and public holidays. ShopNest does not guarantee delivery by specific dates unless an explicit date-guaranteed delivery service is purchased and confirmed at checkout.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 2: WHAT COUNTS AS A LATE DELIVERY
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+2.1 Definition of Late Delivery
+A delivery is considered "late" only when the actual delivery date exceeds the OUTER BOUND of the estimated delivery window shown at checkout, AND at least one full business day has elapsed beyond that outer bound. 
+
+Example: Checkout showed "Delivery by October 5–9." If the item has not arrived by end of day October 10 (one business day beyond the outer bound), it qualifies as a late delivery.
+
+2.2 What is NOT a Late Delivery
+  - Delivery within the estimated window but later than the earliest date shown
+  - Delivery delayed due to incorrect or incomplete address provided by customer
+  - Delivery delayed due to failed delivery attempt (customer unavailable, gate locked, etc.)
+  - Delivery delayed due to customs hold (international orders)
+  - Delivery delayed due to force majeure events (floods, strikes, government restrictions)
+
+2.3 Late Delivery Compensation
+For confirmed late deliveries on first-party orders (not marketplace):
+  - Standard delivery: ShopNest Wallet credit of ₹50 / $2 per day of delay (up to 5 days / ₹250 / $10 maximum)
+  - Express delivery: Full refund of express delivery fee + ShopNest Wallet credit of ₹75 / $3 per day of delay
+  - Same-day delivery: Full refund of same-day delivery fee + ShopNest Wallet credit of ₹100 / $5
+
+Late delivery compensation is not available for marketplace seller orders. For marketplace late deliveries, customers should contact the seller directly or use the Marketplace Resolution Center.
+
+2.4 Late Delivery Claims Process
+  (a) Log in and go to "My Orders"
+  (b) Select the affected order
+  (c) Click "Report an Issue" → "Late Delivery"
+  (d) ShopNest will verify tracking data and automatically apply compensation within 2 business days if the claim is valid
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 3: FAILED DELIVERY ATTEMPTS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+3.1 First Delivery Attempt Failure
+If a delivery attempt fails (customer not present, access denied, etc.):
+  - The carrier will leave a delivery notification card and attempt re-delivery the next business day
+  - Customer will receive an SMS/email notification with rescheduling options
+
+3.2 Maximum Re-delivery Attempts
+ShopNest's carrier partners will attempt delivery up to a maximum of 3 times at the primary delivery address. After 3 failed attempts:
+  - The item is held at the nearest carrier facility for 5 business days
+  - Customer must contact the carrier or ShopNest Support to arrange pickup or rescheduling
+  - If not collected or rescheduled within 5 business days: item is returned to ShopNest fulfillment center
+
+3.3 Returned-to-Origin Orders
+When an order is returned to origin (RTO) due to failed delivery:
+  - ShopNest will contact the customer via email and SMS within 2 business days of RTO confirmation
+  - Customer may choose: re-delivery to the same or alternate address (free of charge, once) OR full refund
+  - If no response within 10 business days, a full refund will be issued automatically
+
+3.4 Customer Address Errors
+If delivery fails due to an incorrect, incomplete, or outdated address provided by the customer at checkout:
+  - Re-delivery to a corrected address incurs a re-delivery fee of ₹99 / $3.99
+  - If the item is returned to origin due to address error, re-dispatch requires repayment of original shipping fee
+  - ShopNest will attempt ONE free re-delivery to a corrected address if the error is a minor typographical issue (e.g., wrong pin code for an otherwise valid address) — at ShopNest's discretion
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 4: LOST AND MISSING PACKAGES
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+4.1 Definition of a Lost Package
+A package is classified as "lost" when:
+  (a) Tracking shows no movement for more than 10 business days AND the estimated delivery window has passed, OR
+  (b) Tracking shows "Delivered" but the customer reports non-receipt, AND at least 72 hours have elapsed since the delivery scan (to allow for delayed carrier updates), AND a safe-location delivery cannot be confirmed
+
+4.2 Investigation Period
+Upon a lost package report, ShopNest will:
+  - Open a carrier investigation within 1 business day
+  - The carrier investigation takes 5–10 business days
+  - During investigation, no replacement or refund can be issued (exception: see Section 4.4)
+
+4.3 Resolution After Investigation
+  - If the package is located: delivery will be rescheduled at no cost
+  - If the package is confirmed lost by the carrier: ShopNest will issue a full replacement or full refund (customer's choice) within 5 business days of loss confirmation
+
+4.4 Expedited Resolution — High-Value Orders
+For orders above ₹5,000 / $100 in value, ShopNest may, at its discretion, issue a replacement or refund before the carrier investigation concludes, based on the customer's account history and order context. This is not guaranteed and is evaluated case-by-case.
+
+4.5 "Delivered but Not Received" Claims
+When the carrier marks a package as delivered but the customer reports non-receipt:
+  - ShopNest will request the customer to:
+    (a) Check with neighbors, building security, or alternate members of the household
+    (b) Check for a carrier notification card indicating safe location delivery
+    (c) Wait 72 hours from the delivery scan for any delayed physical arrival
+  - ShopNest will review GPS delivery confirmation and/or delivery photo if available from the carrier
+  - If delivery cannot be confirmed: ShopNest will file a carrier claim and resolve per Section 4.3
+  - If delivery IS confirmed (GPS + photo): ShopNest may deny the lost package claim and advise the customer to file a police report for potential porch theft. ShopNest is not liable for theft after confirmed delivery, but may offer partial compensation as a goodwill gesture at its discretion.
+
+4.6 Repeated "Not Received" Claims
+Customers who file "delivered but not received" claims on more than 2 orders within any 12-month period will be subject to enhanced verification for future claims, including mandatory police report submission. Accounts with patterns consistent with fraudulent "not received" claims may be suspended per POL-012.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 5: SHIPPING FEES AND FREE SHIPPING THRESHOLDS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+5.1 Free Shipping Threshold
+  - India: Orders above ₹499 qualify for free standard shipping (first-party items only)
+  - US: Orders above $35 qualify for free standard shipping (first-party items only)
+  - Orders below these thresholds incur shipping fees per Section 5.2
+
+5.2 Standard Shipping Fees (Below Threshold)
+  - India: ₹49–₹99 depending on item weight and delivery zone
+  - US: $4.99–$7.99 depending on item weight and delivery zone
+
+5.3 Express and Same-Day Fees
+  - Express (India): ₹99–₹199 depending on item and location
+  - Express (US): $9.99–$14.99
+  - Same-Day (India): ₹149–₹249
+  - Same-Day (US): $14.99–$19.99
+
+5.4 Shipping Fee Refundability
+Shipping fees are non-refundable except:
+  - Order cancelled before dispatch: full shipping fee refunded
+  - Late delivery (express/same-day only): delivery fee refunded per Section 2.3
+  - ShopNest-initiated cancellation: full shipping fee refunded
+  - Return due to ShopNest error or product defect: full shipping fee refunded
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 6: DELIVERY TO PO BOXES AND SPECIAL ADDRESSES
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+6.1 PO Box Delivery
+ShopNest supports delivery to PO Boxes for items weighing less than 5 kg and qualifying for standard delivery. The following categories CANNOT be delivered to PO Boxes:
+  - Large appliances and furniture
+  - Hazardous materials
+  - Electronics above ₹10,000 / $300 (signature required at a physical address)
+  - Perishables and temperature-sensitive items
+
+6.2 Business Addresses
+Delivery to business addresses follows the same timelines as residential delivery. ShopNest is not liable for packages accepted by a business receptionist or mailroom and subsequently lost within the business premises.
+
+6.3 International Delivery (Non-India, Non-US)
+ShopNest currently ships to select international destinations. International shipping timelines range from 10–30 business days. International orders may be subject to customs duties, import taxes, and regulatory fees that are the responsibility of the recipient. ShopNest cannot be held responsible for delays caused by customs processing.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 7: PERISHABLE ITEM DELIVERY — SPECIAL RULES
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+7.1 Temperature-Controlled Delivery
+Perishable items (food, dairy, fresh produce) that require temperature-controlled shipping are packed with insulated packaging and ice packs rated for the standard delivery window for the delivery zone. ShopNest does not guarantee temperature maintenance beyond the estimated delivery window.
+
+7.2 Customer Responsibility on Delivery
+For perishable orders, the customer must:
+  (a) Be available to receive the delivery or designate a responsible recipient
+  (b) Refrigerate or appropriately store the item immediately upon receipt
+  (c) Inspect the item within 2 hours of delivery and report any damage or quality issues within 24 hours of delivery
+
+7.3 Consequences of Delayed Receipt
+ShopNest is not responsible for quality degradation of perishables that occurs due to:
+  - Customer not being available to receive the delivery
+  - Delayed refrigeration after delivery
+  - Customer failing to check items within the 24-hour inspection window
+
+7.4 Late Delivery of Perishables — Special Provision
+If a perishable item arrives late (beyond the outer bound of the delivery window) AND the item has deteriorated in quality as a result of the delay (not due to customer-side handling), ShopNest will offer:
+  - Full refund OR replacement at no cost to the customer
+  - Customer does NOT need to return the deteriorated perishable item
+  - Photo evidence of the quality issue must be submitted within 24 hours of delivery
+  - This provision applies to first-party perishable orders only. Marketplace perishable orders are handled per POL-006.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 8: SHIPPING RESTRICTIONS BY ITEM CATEGORY
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+8.1 Items Restricted from Certain Delivery Methods
+The following items cannot be shipped via express or same-day delivery:
+  - Lithium batteries above 100Wh
+  - Pressurized containers (perfumes above 100ml, aerosols)
+  - Alcohol (subject to regional licensing laws)
+  - Firearms, ammunition, and related accessories
+  - Live animals
+
+8.2 Items with Mandatory Signature Requirement
+The following item categories require recipient signature at delivery. If the recipient is unavailable, re-delivery will be attempted per Section 3:
+  - Electronics above ₹10,000 / $300
+  - Jewelry above ₹5,000 / $150
+  - All alcohol deliveries (where permitted)
+  - All orders flagged by the fraud prevention system
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 9: REGIONAL SHIPPING POLICY VARIATIONS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+9.1 California (US)
+Certain product categories face additional shipping restrictions in California:
+  - Electronic waste disposal fee (e-waste fee) automatically applied to qualifying electronics orders shipped to California addresses
+  - Certain chemical products prohibited from shipment to California under Proposition 65
+
+9.2 European Union
+EU orders include mandatory carbon-neutral shipping for all standard deliveries at no extra charge, funded by ShopNest's sustainability program. Express and same-day options in EU regions are limited to select metropolitan areas.
+
+9.3 India — Remote Areas
+Orders to remote/rural pin codes (classified as "Remote" by India Post or private couriers) may incur an additional handling surcharge of ₹50–₹150, disclosed at checkout. Delivery timelines for remote areas are extended to 10–14 business days.
+
+END OF DOCUMENT — POL-003 v5.0
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 10: TRICKY SHIPPING SCENARIOS AND EDGE CASES
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+10.1 Package Marked Delivered But Tracking Shows It Was Delivered to a Neighbor
+If tracking or delivery photo evidence shows the package was delivered to an adjacent address or neighbor (visible from GPS coordinates or photo metadata), ShopNest treats this as a carrier error, not a customer-side issue. In this case:
+  - Customer is advised to check with the neighbor first
+  - If the neighbor does not have the package: ShopNest opens a carrier claim and treats it as a lost package per Section 4.3
+  - The 72-hour wait period (Section 4.5) is waived because the delivery photo/GPS confirms incorrect delivery location
+
+10.2 Delivery in Rural / Remote Areas — Extended Timeline Disputes
+For customers in rural or remote areas where the delivery timeline is 6–14 business days, "late delivery" claims are evaluated against the extended timeline disclosed at checkout, not the metro standard. A package is NOT late if it arrives on day 12 for a rural zone with a 6–14 day estimate. Agents must verify the delivery zone classification before assessing a late delivery claim.
+
+10.3 Perishable Item — Same-Day Delivery Delayed to Next Day
+If a same-day delivery perishable is delayed to the following day by the carrier, ShopNest proactively contacts the customer on the morning of the original delivery date to alert them to the delay. ShopNest automatically initiates a quality review. If the customer reports quality issues within 24 hours of actual delivery (which is the day after expected delivery), the claim is treated as a valid late-delivery quality dispute under POL-009 Section 5.2. The customer does not need to explicitly file the claim — the proactive notification triggers the review process.
+
+10.4 Customer Claims Late Delivery But Tracking Shows On-Time
+If the carrier's tracking data shows delivery within the estimated window, but the customer claims they did not receive the item until later, ShopNest relies on the carrier's electronic tracking record as the authoritative delivery timestamp. Physical receipt time cannot be independently verified. The carrier timestamp governs late delivery determinations. If the customer believes the carrier record is incorrect, they may file a formal carrier dispute — ShopNest will mediate but cannot override verified carrier records without the carrier's own acknowledgment of error.
+
+10.5 Force Majeure Delays
+Delivery delays caused by events beyond ShopNest's or its carriers' reasonable control — including but not limited to: natural disasters, floods, political unrest, government-mandated lockdowns, port strikes, or severe weather — are classified as force majeure delays. For force majeure delays:
+  - ShopNest's late delivery compensation (Section 2.3) does NOT apply
+  - Customers who wish to cancel due to force majeure delays may do so per POL-002 cancellation rules
+  - Refunds for cancelled orders are processed normally regardless of force majeure cause
+
+10.6 Multiple Attempts Failed — Customer Wants Compensation for Inconvenience
+ShopNest does not offer compensation merely for multiple failed delivery attempts if the failures were due to the customer being unavailable. The re-delivery process (Section 3) is available free of charge up to 3 times. If the customer believes the delivery attempts were not actually made (no notification, no card left), they should report this to ShopNest with as much specificity as possible (time window, whether they were home). If ShopNest confirms the carrier did not attempt delivery as claimed, compensation may be offered as a goodwill gesture at a supervisor's discretion.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 11: CARRIER PARTNERS AND SERVICE LEVEL AGREEMENTS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+11.1 ShopNest Carrier Partners
+ShopNest partners with multiple carrier networks to ensure nationwide and international coverage. Carriers are assigned to shipments based on: delivery zone, item size and weight, delivery type (standard/express/same-day), and carrier capacity at time of dispatch. The customer's preferred carrier cannot be guaranteed.
+
+11.2 Carrier Performance Standards
+All ShopNest carrier partners must meet minimum performance standards:
+  - On-time delivery rate: minimum 95% within estimated window
+  - Package damage rate: maximum 0.5% of shipments
+  - First-attempt delivery success: minimum 80%
+
+Carriers who fail to meet these standards face reduced shipment volume allocation and potential removal from ShopNest's carrier network. However, ShopNest cannot guarantee individual shipment outcomes even with high-performing carriers.
+
+11.3 Customer-Visible Carrier Information
+The carrier name and tracking number are shared with the customer at the time of dispatch via email and in the app. Customers should use the carrier's own tracking portal for the most up-to-date package status, as ShopNest's tracking display may lag the carrier's own system by 2–4 hours.
+
+END OF EXPANDED SECTION — POL-003 v5.0

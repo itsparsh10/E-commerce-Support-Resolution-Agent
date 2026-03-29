@@ -1,0 +1,216 @@
+DOCUMENT TITLE: Regional Policy Addendum — European Union
+DOCUMENT ID: POL-008
+VERSION: 2.1
+EFFECTIVE DATE: January 1, 2024
+LAST UPDATED: February 15, 2024
+ISSUING DEPARTMENT: Legal & Compliance — Europe
+APPLIES TO: All ShopNest orders shipped to European Union member state addresses
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 1: GOVERNING LAW
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1.1 Applicable EU Legislation
+ShopNest's EU operations are governed by:
+  - EU Directive 2011/83/EU (Consumer Rights Directive)
+  - EU Regulation 2016/679 (GDPR — General Data Protection Regulation)
+  - EU Directive 2019/771 (Sale of Goods Directive)
+  - EU Directive 2020/1828 (Representative Actions Directive)
+  - EU Omnibus Directive 2019/2161 (price transparency and promotional discounts)
+
+1.2 Conflict Resolution
+Where this Regional Policy Addendum (POL-008) conflicts with ShopNest's main policies, EU law and this addendum prevail. EU customers always receive the higher of (a) ShopNest standard policy benefits or (b) minimum EU consumer law entitlements.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 2: EU 14-DAY RIGHT OF WITHDRAWAL
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+2.1 What Is the Right of Withdrawal
+Under EU Directive 2011/83/EU Article 9, EU consumers have the right to withdraw from a distance purchase within 14 days of receiving the goods, without providing any reason, and without penalty. ShopNest's 30-day return window SUPERSEDES the 14-day minimum for non-excluded categories, meaning EU customers automatically have 30 days.
+
+2.2 How to Exercise the Right of Withdrawal
+  - Customer submits a clear withdrawal statement through the ShopNest portal or by using the model withdrawal form (available at shopnest.com/eu/withdrawal)
+  - ShopNest must confirm receipt of the withdrawal statement immediately
+  - Customer must return the goods within 14 days of sending the withdrawal notice
+
+2.3 Cost of Return Under Right of Withdrawal
+  - Unless ShopNest has agreed to bear the return costs, the customer bears the direct cost of returning the goods (standard withdrawal, not due to defect or error)
+  - ShopNest provides a discounted return shipping label at €4.99 for EU customers who initiate returns through the portal
+
+2.4 Refund Under Right of Withdrawal
+ShopNest must refund the customer within 14 calendar days of:
+  (a) Receiving the returned goods, OR
+  (b) Receiving proof of return shipment from the customer — whichever comes first
+  - Refund includes the original delivery charge paid (up to the cost of standard delivery)
+  - Refund does NOT include additional charges if the customer chose a premium delivery option at checkout (only standard delivery cost refunded)
+  - Refund is processed to the original payment method
+
+2.5 Excluded Categories — EU Right of Withdrawal Does Not Apply
+Per Article 16 of EU Directive 2011/83/EU, the right of withdrawal does NOT apply to:
+  (a) Perishable goods or goods with short expiry dates
+  (b) Sealed goods that are not suitable for return due to health protection or hygiene reasons, when opened after delivery (hygiene items)
+  (c) Goods made to the consumer's specifications or clearly personalized
+  (d) Sealed audio, video, or computer software once unsealed after delivery
+  (e) Newspapers, periodicals, or magazines (except subscription contracts)
+  (f) Accommodation, transport, car rental, catering, or leisure services for a specific date
+  (g) Digital content not supplied on a tangible medium, once performance has begun with consumer consent
+
+CRITICAL NOTE FOR SUPPORT AGENTS: EU customers CANNOT claim the right of withdrawal for opened hygiene items or perishables. These exclusions override the customer's preference. However, if such items were damaged, wrong, or defective, the customer has separate rights under the Sale of Goods Directive (Section 4 of this document) that apply regardless of these exclusions.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 3: GDPR — DATA HANDLING IN RETURNS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+3.1 Data Collected During Returns
+When an EU customer initiates a return, ShopNest collects:
+  - Return reason (selected from a dropdown, not free text by default to minimize data)
+  - Photographs submitted as evidence
+  - Communication history
+
+All data collected is processed under ShopNest's Privacy Policy in accordance with GDPR Article 6(1)(b) (performance of contract) and Article 6(1)(c) (legal obligation).
+
+3.2 Data Retention for Returns
+Return-related data is retained for:
+  - 3 years from the date of resolution for financial record-keeping purposes
+  - Photographs are deleted after 12 months from dispute resolution
+
+3.3 Customer Rights Over Return Data
+EU customers have the right to:
+  - Access their return data (subject access request)
+  - Correct inaccurate return records
+  - Request deletion of return data, subject to legal retention requirements (ShopNest may retain financial records for 3 years even upon deletion request)
+
+3.4 Support Agent GDPR Obligations
+Support agents handling EU customer data must:
+  - Not share personal data across tickets belonging to different customers
+  - Not request more personal information than is strictly necessary to resolve the dispute
+  - Direct EU customers to privacy@shopnest.com for GDPR-related requests
+  - Never include personal identifiers (full card numbers, passport details, national ID numbers) in ticket notes
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 4: EU SALE OF GOODS DIRECTIVE — DEFECT RIGHTS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+4.1 Statutory Guarantee
+Under EU Directive 2019/771, EU customers are entitled to a 2-year statutory guarantee on all goods. During this period, ShopNest is liable for any lack of conformity that existed at the time of delivery. This is separate from and additional to any voluntary manufacturer's warranty.
+
+4.2 What "Lack of Conformity" Means
+A good lacks conformity if it:
+  - Does not match the description, type, quantity, quality, or functionality required by the contract
+  - Is not fit for the purpose the consumer intends (if the consumer informed ShopNest of this purpose and ShopNest accepted it)
+  - Does not come with accessories, instructions, or other items required by the contract
+  - Is not in the quality and functionality of goods of the same type that the consumer can reasonably expect
+
+4.3 Remedies Under the 2-Year Guarantee
+EU customers whose goods lack conformity are entitled to:
+  - First: Free repair or replacement (at customer's choice, unless one option is disproportionate)
+  - If repair/replacement is not possible, not completed within a reasonable time, or causes significant inconvenience: price reduction or full refund
+
+4.4 Presumption of Pre-Existing Defect
+For the first 12 months after delivery, any lack of conformity is presumed to have existed at the time of delivery. ShopNest bears the burden of proving the item was conforming at delivery. After 12 months (months 13–24), the customer must demonstrate that the defect existed at delivery.
+
+4.5 Relationship to Standard Return Policy
+The 2-year statutory guarantee is a separate legal right from the 30-day standard return window. An EU customer may be past the 30-day return window but still have rights under the 2-year guarantee for a genuine manufacturing defect. These rights are non-waivable and apply regardless of any ShopNest policy to the contrary.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 5: EU OMNIBUS DIRECTIVE — PRICE TRANSPARENCY
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+5.1 30-Day Price History Disclosure
+When ShopNest displays a promotional price or "was/now" pricing for EU customers, the "previous price" must represent the lowest price at which the item was sold in the 30 days prior to the promotion. ShopNest's EU product listings include a "30-day lowest price" indicator to comply with this requirement.
+
+5.2 Prohibition on Fake Price Reductions
+ShopNest is prohibited from artificially inflating a "previous price" to make a discount appear larger than it is. EU customers who believe a promoted discount was based on an inflated prior price may file a complaint via the EU Online Dispute Resolution (ODR) platform.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 6: EU MARKETPLACE SELLER ORDERS — SPECIFIC RULES
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+6.1 Seller Identity Disclosure
+For all EU marketplace transactions, ShopNest must disclose whether the seller is a business or a private individual, as EU consumer law only applies to business-to-consumer (B2C) transactions. ShopNest's marketplace is open only to registered business sellers in the EU, ensuring B2C protections apply to all EU marketplace purchases.
+
+6.2 EU Seller Return Minimum
+EU marketplace sellers on ShopNest must offer at minimum the 14-day withdrawal period required by EU law. ShopNest's 30-day standard further supersedes this for non-excluded categories. EU customers on marketplace orders receive whichever is longest: (a) the seller's own policy, (b) 30 days (ShopNest standard), or (c) 14 days (EU minimum) — in practice, the 30-day ShopNest standard is longest in all non-excluded categories.
+
+6.3 Conflict: EU Marketplace Seller "No Returns" Policy
+An EU marketplace seller listing "No Returns" is INVALID under EU law for non-excluded categories. ShopNest will not allow EU-facing seller listings to state "No Returns" for standard goods categories. If a seller attempts to use a "no returns" clause to reject a valid EU customer withdrawal request, ShopNest will override the seller's decision and process the return.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 7: ALTERNATIVE DISPUTE RESOLUTION — EU
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+7.1 EU Online Dispute Resolution Platform
+EU customers who cannot resolve a dispute with ShopNest through internal channels may use the European Commission's Online Dispute Resolution (ODR) platform at ec.europa.eu/consumers/odr. ShopNest participates in ADR proceedings managed through this platform.
+
+7.2 ShopNest's ADR Entity
+ShopNest is registered with [EU ADR Entity Name] as its designated Alternative Dispute Resolution entity for EU consumer disputes. Contact details for the ADR entity are available at shopnest.com/eu/adr.
+
+END OF DOCUMENT — POL-008 v2.1
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 8: EU SHIPPING AND CUSTOMS RULES
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+8.1 VAT and Import Duties
+All prices displayed to EU customers include applicable VAT at the rate of the destination EU member state. ShopNest is registered for the EU One Stop Shop (OSS) VAT scheme and collects and remits VAT on behalf of sellers for B2C transactions across EU member states. Customs duties are not separately charged for intra-EU shipments. For goods imported from non-EU countries, applicable import duties are disclosed at checkout and collected by ShopNest on behalf of the relevant customs authority.
+
+8.2 Carbon-Neutral Shipping
+ShopNest's EU operations offer carbon-neutral standard shipping on all first-party orders at no additional charge. This is achieved through a combination of route optimization, carrier partnerships with electric vehicle fleets, and carbon offset purchases. Express shipping in the EU also benefits from a partial carbon offset. ShopNest publishes its carbon offset methodology at shopnest.com/eu/sustainability. This program is voluntary, not mandated by EU law, and may be modified or discontinued at ShopNest's discretion.
+
+8.3 Packaging Regulations
+EU packaging regulations require ShopNest to minimize unnecessary packaging, use recyclable materials wherever feasible, and comply with the EU Packaging and Packaging Waste Directive. ShopNest's EU packaging meets these requirements. Customers who receive packaging they believe is excessive may report it to sustainability@shopnest.com.
+
+8.4 Cross-Border Intra-EU Delivery
+Customers ordering from a ShopNest EU regional hub to a different EU member state may experience delivery times of 4–8 business days for standard delivery. Express options may not be available for all cross-border intra-EU routes. Delivery timelines displayed at checkout reflect estimated times for the customer's specific route.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 9: EU DIGITAL SERVICES ACT COMPLIANCE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+9.1 DSA Obligations
+ShopNest is subject to the EU Digital Services Act (DSA) as an online marketplace. Key DSA obligations relevant to customers include:
+
+Transparency in recommendations: ShopNest discloses the main parameters used in its product recommendation algorithm to EU customers. Customers may opt out of personalized recommendations and receive recommendations based on criteria other than their personal browsing history.
+
+Notice and action for illegal content: EU customers can report illegal content (counterfeit listings, fraudulent sellers, prohibited items) through ShopNest's DSA-compliant reporting mechanism at shopnest.com/eu/report. ShopNest must act on valid reports promptly.
+
+Seller traceability: Under the DSA, all marketplace sellers visible to EU customers must be identifiable (name, address, registration number). ShopNest maintains and publishes this information for all active EU-facing sellers.
+
+9.2 DSA Out-of-Court Dispute Resolution
+In addition to the ADR options described in Section 7, EU customers disputing ShopNest's content moderation decisions (e.g., removal of a seller they purchased from) have DSA-specific out-of-court dispute resolution rights through certified DSA dispute settlement bodies.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 10: SUPPORT AGENT CHEAT SHEET — EU ORDERS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+10.1 Quick Reference for Common EU Scenarios
+
+Scenario: EU customer wants to return a standard apparel item on day 25.
+Policy: 30-day window applies (ShopNest standard, supersedes EU 14-day minimum). Accept return.
+
+Scenario: EU customer wants to return an opened hygiene item.
+Policy: Right of withdrawal excluded per Article 16(e). Deny return unless defect or damage claim applies.
+
+Scenario: EU customer wants to return a perishable food item.
+Policy: Right of withdrawal excluded per Article 16(d). Deny return unless quality dispute filed within 24 hours.
+
+Scenario: EU customer reports a product defect 14 months after purchase.
+Policy: EU 2-year statutory guarantee applies. Defect investigation required. Customer must demonstrate defect existed at delivery (after 12 months). Escalate to Legal & Compliance.
+
+Scenario: EU marketplace seller says "no returns" — customer wants to return standard electronics.
+Policy: Seller "no returns" clause is INVALID for EU customers on non-Article-16 items. Override seller policy and process return per ShopNest 30-day standard.
+
+Scenario: EU customer on Final Sale item wants to exercise withdrawal right.
+Policy: ESCALATE — this is a legal grey area (POL-010 Section 4.1). Do not unilaterally deny or approve. Route to Legal & Compliance team.
+
+Scenario: EU customer requests GDPR data deletion.
+Policy: Direct to privacy@shopnest.com. Do not action data deletion through support ticket alone. Financial records may be retained per legal obligation even if deletion is requested.
+
+10.2 GDPR Forbidden Actions for Support Agents
+  - Never paste a customer's personal data into a shared support channel or group chat
+  - Never email personal order details to an unverified email address
+  - Never access another customer's account data while resolving a different customer's ticket
+  - Never share IP address, device fingerprint, or fraud flag information with the customer
+  - Never ask a customer to send photos of government ID via chat; use the secure document upload portal
+
+END OF EXPANDED SECTION — POL-008 v2.1

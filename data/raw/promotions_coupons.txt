@@ -1,0 +1,224 @@
+DOCUMENT TITLE: Promotions, Coupons & Discount Terms Policy
+DOCUMENT ID: POL-004
+VERSION: 2.8
+EFFECTIVE DATE: January 1, 2024
+LAST UPDATED: March 1, 2024
+ISSUING DEPARTMENT: Marketing & Customer Experience
+APPLIES TO: All promotional codes, coupons, cashback offers, and sale events on ShopNest
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 1: TYPES OF PROMOTIONS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+ShopNest offers the following types of promotional discounts:
+
+1.1 Platform-Wide Sale Events
+Scheduled sale events (e.g., ShopNest Grand Sale, Big Day Sale, Festive Bonanza) where discounts are applied automatically to participating products. No coupon code is required. Products participating in sale events are marked with a "SALE" badge. Sale prices are valid only during the published sale window and revert to standard pricing after the sale ends.
+
+1.2 Coupon Codes
+Alphanumeric codes that customers enter at checkout to receive a discount. Coupon codes may be:
+  - Customer-specific (single-use, issued to one account)
+  - Category-specific (valid only on qualifying product categories)
+  - Minimum-order-value coupons (valid only when cart value meets the threshold)
+  - General circulation (publishable, multi-use, may have a usage cap)
+
+1.3 Bank and Payment Partner Offers
+Discounts offered in partnership with specific banks or payment providers (e.g., "10% off on HDFC Credit Card"). These are applied automatically when the qualifying payment method is selected at checkout. Bank offers are:
+  - Non-stackable with any coupon codes (see Section 3)
+  - Subject to the bank's own terms and conditions in addition to ShopNest's terms
+  - Typically capped at a maximum discount amount specified in the offer terms
+
+1.4 ShopNest Wallet Cashback
+Cashback credited to the ShopNest Wallet after a qualifying purchase. Cashback is not a discount at checkout — it is credited after the order is delivered and the return window has closed (typically 35–65 days after purchase). Cashback is not credited if the order is returned or refunded.
+
+1.5 Referral Credits
+Credits earned by referring new customers to ShopNest. Referral credits:
+  - Are credited to ShopNest Wallet after the referred customer completes their first purchase
+  - Have a 90-day validity from credit date
+  - Cannot be transferred or combined with other referral credits
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 2: COUPON TERMS AND CONDITIONS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+2.1 One Coupon Per Order
+Only ONE coupon code may be applied per order at checkout. If a customer attempts to apply multiple coupon codes, only the first code entered will be applied. The system will not automatically select the higher-value coupon.
+
+2.2 Minimum Order Value
+Coupons with a minimum order value requirement must be met by the subtotal of qualifying items in the cart (before shipping and taxes). Non-qualifying items (items from excluded categories, marketplace seller items unless the coupon explicitly includes them) do not count toward the minimum.
+
+2.3 Maximum Discount Cap
+All coupons are subject to a maximum discount cap stated in the coupon's terms. Example: A "20% off" coupon with a cap of ₹300 / $10 will apply 20% discount up to ₹300 / $10 in savings, regardless of cart value.
+
+2.4 Coupon Expiry
+All coupons have an expiry date. Expired coupons cannot be applied and will show an error at checkout. ShopNest does not extend coupon validity under any circumstances. Customers who did not use a coupon before expiry are not eligible for replacement codes unless explicitly stated in the coupon's terms.
+
+2.5 Coupon Misuse and Fraud
+Coupons obtained through unauthorized channels, resold, or used in a manner inconsistent with their stated terms will be voided without notice. Orders placed with voided coupons may be cancelled. Customer accounts found to be systematically exploiting promotional codes may be suspended per POL-012.
+
+2.6 Category Exclusions — Standard
+Unless explicitly stated otherwise, ShopNest coupons DO NOT apply to:
+  - Marketplace seller items (unless the coupon explicitly states "including marketplace sellers")
+  - Items already discounted by 50% or more in a sale event
+  - Groceries and perishables
+  - Gold and silver jewelry (hallmarked)
+  - Electronics above ₹50,000 / $1,500
+  - Gift cards and ShopNest Wallet top-ups
+  - Items marked "Final Sale"
+
+2.7 Coupon Application on Multi-Item Orders
+When a cart contains both qualifying and non-qualifying items, the coupon discount applies only to the qualifying items' subtotal, not the entire cart value.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 3: STACKABILITY RULES
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+3.1 General Non-Stackability Rule
+By default, promotions and discounts on ShopNest are NOT stackable. The following combinations are explicitly prohibited:
+  - Coupon code + bank/card offer on the same order (only one can apply)
+  - Coupon code + sale event discount (if an item is already discounted in a sale, a coupon cannot further reduce it below the sale price)
+  - Two coupon codes simultaneously
+
+3.2 Exceptions — Explicitly Stackable Promotions
+Certain promotions are explicitly marked as "stackable" or "combinable" in their terms. These are limited-time exceptions and will be clearly labeled. Currently approved stackable combinations:
+  - ShopNest Wallet cashback + coupon code (cashback is post-purchase, not a checkout discount, so it does not conflict)
+  - Loyalty points redemption + coupon code (loyalty points are a separate currency, not a promotional discount)
+  - Free shipping coupon + percentage-off coupon (free shipping and product discount are separate line items and may be combined if the free shipping offer is marked "combinable")
+
+3.3 Bank Offer + Coupon Code Conflict Resolution
+If a customer applies a coupon code AND uses a qualifying bank card, the system will automatically apply only the higher-value discount. The lower-value discount will be dropped. The customer will receive a notification at checkout. ShopNest does NOT allow overriding this system behavior to stack both discounts.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 4: REFUNDS AND CANCELLATIONS INVOLVING PROMOTIONS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+4.1 Refund Amount for Discounted Items
+When a discounted item is returned, the refund is based on the ACTUAL AMOUNT PAID by the customer after applying any coupons, bank offers, or promotional discounts. ShopNest does not refund the original (pre-discount) item price.
+
+Example: Item priced at ₹2,000. Customer used a 20% coupon → paid ₹1,600. Refund on return = ₹1,600 (not ₹2,000).
+
+4.2 Coupon Restoration on Cancelled / Returned Orders
+  - Customer-specific, single-use coupons: The coupon code is restored to the customer's account if the order is cancelled before dispatch. If the order is returned after delivery, the coupon is NOT restored (it was used and fulfilled).
+  - General circulation coupons: Not restored on cancellation or return, as the code may still be valid and usable.
+  - Expired coupons: Even if an order with an expired coupon is cancelled, the expired coupon is NOT restored or extended.
+
+4.3 Cashback Reversal on Returns
+ShopNest Wallet cashback earned from a returned order will be reversed from the ShopNest Wallet. If the cashback has already been spent, the reversal will result in a negative Wallet balance, which must be cleared before the Wallet can be used for future purchases.
+
+4.4 Partial Returns on Promotional Orders
+For multi-item orders where a coupon applied to the total, a proportional share of the coupon discount is attributed to each item. On partial return, the refund equals the item's proportional post-coupon price.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 5: SIGN-UP AND FIRST-ORDER PROMOTIONS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+5.1 New Customer Welcome Coupon
+First-time customers receive a welcome coupon upon account registration. Terms:
+  - Valid for 30 days from account creation
+  - Applicable on the customer's first order only
+  - Minimum order value: ₹499 / $15
+  - Maximum discount: ₹200 / $8
+  - Not applicable to marketplace-only items, gift cards, or final sale items
+
+5.2 One Account Per Customer
+Welcome coupons are issued per customer, not per email address. Creating multiple accounts to claim multiple welcome coupons is a violation of ShopNest's terms of service. Detected duplicate accounts will be merged and excess coupons voided. Repeat violations may result in account termination.
+
+5.3 Referral Program Terms
+  - Referrer receives ₹100 / $3 Wallet credit per successful referral
+  - Referred new customer receives a 15% first-order discount (capped at ₹150 / $5)
+  - "Successful referral" requires the referred customer to complete their first purchase of at least ₹499 / $15 within 60 days of registration
+  - Self-referrals (referring oneself via a different account) are prohibited and will result in forfeiture of all referral credits and possible account suspension
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 6: PRICE MATCH POLICY
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+6.1 No Price Match Guarantee
+ShopNest does NOT offer a price match guarantee against competitor platforms (Amazon, Flipkart, Meesho, Myntra, or any other retailer). Customers requesting competitor price matches will be politely declined. Support agents must not offer manual discounts or unauthorized coupon codes as price match alternatives.
+
+6.2 ShopNest Internal Price Drop Protection
+If the price of an item drops on ShopNest within 7 days of a customer's purchase (for the same item from the same seller, same variant), the customer may request a price adjustment credit:
+  - The difference will be credited to ShopNest Wallet (not original payment method)
+  - Applies to first-party orders only
+  - Maximum price adjustment credit: ₹500 / $15
+  - Does not apply to sale event pricing, flash sales, or lightning deals
+
+6.3 Price Drop After Return Window
+Price drop protection is only available within the 7-day window. ShopNest does not honor price drop claims beyond 7 days from purchase, even if the price has fallen significantly.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 7: LIGHTNING DEALS AND FLASH SALES
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+7.1 Nature of Lightning Deals
+Lightning deals and flash sales are time-limited, quantity-limited offers. They are not extended, repeated, or replicated for individual customers who missed the deal window. Support agents must NOT manually apply lightning deal pricing after the deal window has closed.
+
+7.2 Lightning Deal Cancellation
+If a lightning deal item order is cancelled (by customer or ShopNest), the lightning deal price is forfeit. Re-purchase will be at the standard price, as the deal window will have closed.
+
+7.3 Claiming a Lightning Deal
+To claim a lightning deal, the customer must:
+  - Add the item to cart within the deal window
+  - Proceed to checkout and complete payment within 15 minutes of adding to cart
+  - Failure to complete checkout within 15 minutes releases the reserved slot to another customer
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 8: REGIONAL VARIATION — PROMOTIONS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+8.1 India
+Certain bank offers are specific to Indian payment instruments (RuPay cards, UPI platforms, BNPL providers). These offers are not available to customers using international cards or payment methods.
+
+8.2 European Union
+EU regulations prohibit certain promotional practices common in other markets (e.g., "original price" inflation). ShopNest's EU promotions comply with the EU Omnibus Directive, which requires that the displayed "before" price reflects the lowest price charged in the 30 days before the promotion. EU customers have the right to see the 30-day price history.
+
+8.3 United States
+FTC regulations require clear and conspicuous disclosure of promotional terms. All US-facing promotions include a "See Terms" link leading to full terms documentation. Support agents servicing US customers must not make verbal or chat commitments to promotional terms beyond what is documented.
+
+END OF DOCUMENT — POL-004 v2.8
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 9: LOYALTY PROGRAM — SHOPNEST COINS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+9.1 Earning ShopNest Coins
+ShopNest operates a loyalty rewards program called ShopNest Coins. Customers earn Coins on every eligible purchase:
+  - Standard purchases: 1 Coin per ₹10 / $0.30 spent (on qualifying first-party items)
+  - Premium membership purchases: 2 Coins per ₹10 / $0.30 spent
+  - Coins are NOT earned on marketplace seller items, gift cards, or items already discounted more than 50%
+  - Coins are credited 7 days after confirmed delivery (after the risk of return has passed)
+
+9.2 Redeeming ShopNest Coins
+  - Minimum redemption: 100 Coins (= ₹10 / $0.30 discount)
+  - Maximum redemption per order: 2,000 Coins (= ₹200 / $6 discount)
+  - Coins cannot be redeemed for: gift cards, ShopNest Wallet top-ups, marketplace items (unless explicitly stated in the offer)
+  - Redemption is combinable with coupon codes (Coins are a currency, not a promotion — see Section 3.2)
+
+9.3 Coin Expiry
+Coins expire 12 months after the date they are credited, on a first-in-first-out basis. Coins earned earliest expire first. Customers receive an expiry reminder email 30 days before Coin expiry.
+
+9.4 Coin Reversal on Returns
+When an order containing Coin earnings is returned:
+  - Coins earned from that order are reversed from the account at the time of refund
+  - If Coins have already been spent, a negative Coin balance results, cleared against future earnings
+  - Coins used to redeem a discount on a returned order: the Coins are restored to the account, and the refund is for the amount actually paid (post-Coin discount)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 10: GIFT CARDS AND SHOPNEST WALLET
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+10.1 Gift Cards
+  - ShopNest gift cards are available in fixed denominations (₹500, ₹1,000, ₹2,000, ₹5,000 / $10, $25, $50, $100)
+  - Gift cards do not expire (no expiry under Indian law; US gift cards follow applicable state law)
+  - Gift cards cannot be returned or refunded once purchased and activated
+  - Lost or stolen gift card codes: ShopNest is not responsible for unauthorized use of gift card codes; treat gift card codes like cash
+  - Gift cards cannot be used to purchase other gift cards
+
+10.2 ShopNest Wallet
+  - ShopNest Wallet balance does not expire
+  - Wallet balance can be used for any ShopNest purchase (first-party and marketplace)
+  - Wallet balance cannot be transferred to another account or withdrawn as cash
+  - Wallet refunds (from returns, dispute resolutions, or goodwill credits) are credited within 1–2 business days
+  - Maximum Wallet balance: ₹50,000 / $1,000 (KYC verification required for balance above ₹10,000 / $300)
+
+END OF EXPANDED SECTION — POL-004 v2.8
